@@ -4,32 +4,23 @@
 The Relimie application is intended for tracking personal alcohol consumption, identifying emotional triggers, and habit reflection. All generated statistics, trend analyses, and habit charts are created automatically based on user-inputted data. They do not constitute scientifically grounded predictions or absolute facts.
 
 ## 2. Not Professional Advice or Diagnosis
-The materials and data provided by the application do not replace professional advice or treatment. 
+The materials and data provided by the application do not replace professional advice or treatment.
 * **Not Medical or Psychological Advice**: The application does not provide medical diagnoses, treatment for addiction, or therapeutic services. If you have health problems or severe physical dependency, please consult qualified medical professionals.
 * **Tracking Tool Only**: Relimie is a data-tracking tool designed for mindful reflection, not a medical device for clinical diagnosis.
 
-## 3. Subscription & Soft Trial Model
-Relimie operates on a usage-based freemium model.
-* **Free Access**: Users have perpetual access to standard drink logging, "The Orb" status indicator, and breathing exercises.
-* **Diary History**: Historical logs in the Diary remain readable and available to view for all users, regardless of subscription status.
-* **20-Day Limit**: After 20 individual days with logged content (a drink, a diary entry, or tags), the ability to add **new** diary entries, create custom drinks, or view advanced analytics (Trends/Habits) is restricted. Pure sober days with no entry do not count toward this limit.
-* **Premium Access**: Accessing advanced analytics and the ability to add new diary entries after the trial requires a "Relimie Premium" subscription or a Lifetime purchase.
+## 3. Free Version, Free Trial & Subscriptions
+Relimie offers a free basic version alongside an optional "Relimie Premium" subscription.
+* **Free Version**: Core tracking features — such as daily drink and sober-day logging, "The Orb" status indicator, and basic consumption statistics — are available free of charge without a time limit. Previously recorded diary entries remain readable regardless of subscription status.
+* **Relimie Premium**: Extended features — such as daily baseline guidance, deeper analytics (Trends and Habits), adding new diary entries, custom drinks, and further personalization — require an active Relimie Premium subscription.
+* **Free Trial**: Eligible new subscribers on the annual plan can try Relimie Premium free of charge through an introductory offer from the Apple App Store or Google Play (the duration is displayed before confirmation). Unless cancelled at least 24 hours before the trial period ends, the trial automatically converts into a paid, auto-renewing annual subscription.
+* **Earlier Versions (20-Day Limit)**: Users who installed Relimie prior to version 2.3.1 retain their 20-day usage trial (20 individual days with logged drinks, notes, or tags; sober days without notes or tags do not count).
 
-### Premium Options
-Users who choose to upgrade have the following purchase options:
-* **Lifetime Premium** — A one-time payment of €69.99 (EUR for European users) or $69.99 (USD for all other regions) that grants unlimited premium access with no recurring charges.
-* **Annual Subscription** — Billed once per year at a discounted rate compared to monthly billing.
-* **Monthly Subscription** — Billed every month, ideal for short-term commitment.
+### Subscription Options
+Relimie Premium is available as an auto-renewing subscription through your device's app store:
+* **Annual Subscription** — Billed once per year.
+* **Monthly Subscription** — Billed once per month.
 
-> **Note on pricing**: Prices are displayed in the currency of your region. European users are charged in Euro (€); all other users are charged in US Dollars ($). Actual prices may vary slightly based on local App Store / Google Play pricing in your country.
-
-### Lifetime Purchase — Important Conditions
-
-**4a. Duration of Access**
-The term "Lifetime" in "Lifetime Premium" refers to the supported lifetime of the Relimie application, not the personal lifetime of the purchaser. Premium access granted by a one-time purchase remains valid for as long as the application is actively maintained and technically functional. Should the application be discontinued or removed from distribution platforms, no refund or compensation can be guaranteed beyond the provisions of the applicable platform's (Apple App Store / Google Play) refund policies.
-
-**4b. Scope of the One-Time Purchase**
-The Lifetime Premium purchase unlocks **all Pro features available at the time of purchase**, including advanced analytics (Trends & Habits), unlimited diary entries, drink customization, and data export (PDF). This one-time purchase does **not** automatically include potential future services of a substantially different nature (for example: server-based cloud synchronisation, AI coaching, or other cloud-dependent features) that may be introduced in a future version of the application and offered exclusively via a separate subscription tier. Any such future features will be clearly labelled, and existing Lifetime holders will be notified of any changes to the feature scope.
+Subscriptions renew automatically unless cancelled before the end of the current billing period. You can manage or cancel your subscription at any time in your Apple App Store or Google Play account settings. Prices are displayed in the currency of your region as set by the respective store.
 
 ## 4. User Responsibility
 The interpretation of all tracking data and the use of the application are at your own responsibility. The developer is not liable for actions, decisions, or health outcomes made by users based on the metrics displayed in the app.

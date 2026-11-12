@@ -2,6 +2,19 @@
 
 The story so far — here's what changed in each release, newest first.
 
+## Version 2.3.1
+
+Hello Mr. Cork! This update brings a new app icon and a fresh look for the screens you open most.
+
+### 🌟 Major Highlights
+- **Hello Mr. Cork!**: Meet **Mr. Cork** on the new app icon. Inside the app, he shares grounding quotes on the breathing screen and shows how much your consumption, spending and calories have changed in **Trends** since you started using Relimie.
+- **Redesigned Trends, Habits & Diary**: **Trends**, **Consumption Habits** and the **Consumption Diary** have new cards that are easier to read at a glance — including a clear summary of your drinking pattern, a weekday heat strip, and one-tap tag and status filters in the diary.
+- **Personal numbers from day one**: Onboarding now estimates your starting consumption from your habits, so your baseline and comparisons work from the very first day. **Personalization** has a tidier layout, and the baseline slider shows your country's health guideline and its average consumption.
+
+### 🛠 Features & Improvements
+- **Updated data for 35 countries**: Refreshed average consumption, national health guidelines and drink prices across 35 countries.
+- **Visual polish**: Screens and dialogs now fit your live background better.
+
 ## Version 2.3.0
 
 Tracking your drinking doesn't have to be boring. This update brings challenges, your own little town and live backgrounds.

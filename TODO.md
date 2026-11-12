@@ -31,9 +31,10 @@ Tasks 1 (user guide sync, `2b34895`) and 2 (What's New + nav badge, `c475637`) a
   - Challenges card → no index section exists yet; decide the target (e.g. `guide.html#6-challenges`, or a new index section)
   - Check the grid layout with 7 cards at desktop/tablet/phone widths; update CLAUDE.md §4 (currently says 5 cards)
 
-- [ ] **New Ratgeber (article hub) topic**
-  - Pick the topic with the user first
-  - Follow CLAUDE.md §5.1 "To add an article": md files in 3 languages, `articles` registry entry, sitemap URLs + hub lastmod, `llms.txt`, rebuild
+- [x] **Ratgeber articles: Drinking Diary & Craving Journal** (published 2026-10-29: `drinking-diary`, `craving-journal` + EN/DE/RU `.xlsx` templates)
+- [ ] **Next Ratgeber article (~2026-11-12): Benefits of challenges & psychological evidence for small, doable tasks**
+  - Brief in `C:\GitHub\Relimie_marketing\articles\challenges-small-steps\BRIEF.md`
+  - Follow CLAUDE.md §5.1 "To add an article": md files in 3 languages (RU requires explicit user approval), `articles` registry entry + `keywords`, sitemap URLs + hub lastmod, `llms.txt`, rebuild
 
 - [ ] **Russian nav badge wording**: currently `V2.3.0 - трекинг может быть весёлым!` (`navWhatsNew` in `translations.js`), placeholder until the user decides
 

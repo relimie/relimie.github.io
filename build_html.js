@@ -8,12 +8,12 @@ marked.setOptions({ breaks: true, gfm: true });
 
 const root = 'c:/GitHub/relimie.github.io';
 // Semantic app version — shown to users (nav button, schema softwareVersion, What's-New copy).
-const APP_VERSION = '2.3.0';
+const APP_VERSION = '2.3.1';
 // Cache-bust token appended to CSS/JS URLs as ?v= to force browsers & the GitHub Pages CDN
 // to refetch assets. Bump on ANY deploy that changes style.css / script.js / translations.js
 // (otherwise a stale translations.js can leave the old copy/banner showing). Not user-visible,
 // so it does not need to match APP_VERSION — use a build tag or date.
-const ASSET_VERSION = '20261028d';
+const ASSET_VERSION = '20261112b';
 // Store listings and the official badge images. Apple's badge is an SVG served by
 // Apple; Google's is the official Play badge PNG (English is used on all three
 // languages, matching the English-only Apple badge).
@@ -251,7 +251,7 @@ const getPageDescription = (page, lang) => {
             privacy: 'Relimie privacy policy. All your data stays on your device. No cloud storage, no third-party access, no tracking. Ever.',
             terms: 'Terms of service for Relimie — the mindful drinking and alcohol tracking app.',
             impressum: 'Legal disclosure and contact information for Relimie.',
-            whats_new: "What's new in Relimie v2.2.0 — a blood alcohol estimate with time to clear, drink icons under the Orb, a rebuilt consumption overview, and guided tours on every page.",
+            whats_new: "What's new in Relimie v2.3.1 — meet Mr. Cork on the new app icon, redesigned Trends, Habits and Diary cards, personal numbers from day one, and updated data for 35 countries.",
             videos: 'Video guides for Relimie — tutorials on setting your baseline, logging drinks, and using the Cravings Breaker.',
             support: 'Get support for Relimie. Contact us for help with the mindful drinking tracker app.',
             votes: 'Vote on upcoming features for Relimie — help shape the future of the mindful drinking companion app.',
@@ -267,7 +267,7 @@ const getPageDescription = (page, lang) => {
             privacy: 'Datenschutzerklärung für Relimie. Alle Daten bleiben auf deinem Gerät. Kein Cloud-Speicher, kein Tracking.',
             terms: 'Nutzungsbedingungen für Relimie — den achtsamen Trink-Begleiter und Alkohol-Tracker.',
             impressum: 'Impressum für Relimie — gesetzliche Pflichtangaben und Kontaktinformationen.',
-            whats_new: 'Neu in Relimie v2.2.0 — Promille-Schätzung mit Zeit bis zum Abbau, Drink-Symbole unter dem Orb, neu gebaute Konsum-Übersicht und geführte Touren auf jeder Seite.',
+            whats_new: 'Neu in Relimie v2.3.1 — Herr Korken auf dem neuen App-Icon, neue Karten in Trends, Gewohnheiten und Tagebuch, persönliche Zahlen ab dem ersten Tag und aktuelle Daten für 35 Länder.',
             videos: 'Video-Anleitungen für Relimie — Tutorials zu Baseline, Getränken und Heißhunger-Stopper.',
             support: 'Support für Relimie — Kontakt bei Fragen zur App.',
             votes: 'Stimme über neue Funktionen für Relimie ab — gestalte die Zukunft der App mit.',
@@ -283,7 +283,7 @@ const getPageDescription = (page, lang) => {
             privacy: 'Политика конфиденциальности Relimie. Все данные хранятся только на устройстве. Никаких облаков, никакого отслеживания.',
             terms: 'Условия использования Relimie — осознанного помощника для контроля употребления алкоголя.',
             impressum: 'Юридическая информация и контактные данные Relimie.',
-            whats_new: 'Что нового в Relimie v2.2.0 — оценка промилле и время до выведения, значки напитков под Сферой, переработанный обзор потребления и экскурсии по каждой странице.',
+            whats_new: 'Что нового в Relimie v2.3.1 — Господин Пробкин на новой иконке, обновлённые карточки в Тенденциях, Привычках и Дневнике, личные показатели с первого дня и данные для 35 стран.',
             videos: 'Видеогиды по Relimie — уроки по настройке базовой линии, ведению журнала и борьбе с тягой.',
             support: 'Поддержка Relimie — свяжись с нами по вопросам работы приложения.',
             votes: 'Голосуй за новые функции Relimie — помоги сформировать будущее приложения.',
@@ -357,8 +357,8 @@ function getSchemaOrg(lang, pageName, isIndex) {
       "logo": {
         "@type": "ImageObject",
         "url": "https://relimie.com/icon.png",
-        "width": 2048,
-        "height": 2048
+        "width": 576,
+        "height": 576
       },
       "sameAs": [
         "${IOS_URL}",
@@ -466,7 +466,7 @@ function getSchemaOrg(lang, pageName, isIndex) {
             "headline": (articleEntry.title[lang] || articleEntry.title.en).replace(/^Relimie\s*[–-]\s*/, ''),
             "description": articleEntry.description[lang] || articleEntry.description.en,
             "url": url,
-            "image": { "@type": "ImageObject", "url": "https://relimie.com/icon.png", "width": 2048, "height": 2048 },
+            "image": { "@type": "ImageObject", "url": "https://relimie.com/icon.png", "width": 576, "height": 576 },
             "author": { "@id": "https://relimie.com/#organization" },
             "publisher": { "@id": "https://relimie.com/#organization" },
             "datePublished": articleEntry.published,
@@ -546,11 +546,11 @@ function getSchemaOrg(lang, pageName, isIndex) {
             "headline": getPageTitleFull(pageName, lang).replace(/^Relimie\s*[–-]\s*/, ''),
             "description": getPageDescription(pageName, lang),
             "url": `https://relimie.com/${lang}/${pageName}.html`,
-            "image": { "@type": "ImageObject", "url": "https://relimie.com/icon.png", "width": 2048, "height": 2048 },
+            "image": { "@type": "ImageObject", "url": "https://relimie.com/icon.png", "width": 576, "height": 576 },
             "author": { "@id": "https://relimie.com/#organization" },
             "publisher": { "@id": "https://relimie.com/#organization" },
             "datePublished": "2026-04-14",
-            "dateModified": "2026-06-28",
+            "dateModified": "2026-11-12",
             "mainEntityOfPage": { "@type": "WebPage", "@id": `https://relimie.com/${lang}/${pageName}.html` },
             "about": { "@id": "https://relimie.com/#app" },
             "inLanguage": lang
@@ -955,13 +955,14 @@ ${getHreflangTags(pageName)}
     <meta property="og:title" content="${title}">
     <meta property="og:description" content="${description}">
     <meta property="og:url" content="${canonicalUrl}">
-    <meta property="og:image" content="https://relimie.com/icon.png">
+    <meta property="og:image" content="https://relimie.com/apple-touch-icon.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${title}">
     <meta name="twitter:description" content="${description}">
-    <meta name="twitter:image" content="https://relimie.com/icon.png">
-    <link rel="icon" type="image/png" href="../icon.png">
-    <link rel="apple-touch-icon" href="../icon.png">
+    <meta name="twitter:image" content="https://relimie.com/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="576x576" href="../icon.png">
+    <link rel="icon" href="../favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
     <link rel="alternate" type="text/plain" title="LLM Context" href="../llms.txt">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -985,7 +986,7 @@ ${getSchemaOrg(lang, pageName, isIndex)}
 
             <nav class="main-nav">
                 <div class="nav-item">
-                    <a href="whats_new.html" class="nav-whatsnew" data-i18n="navWhatsNew">V2.3.0 - tracking can be fun!</a>
+                    <a href="whats_new.html" class="nav-whatsnew" data-i18n="navWhatsNew">V2.3.1 - Hello Mr. Cork!</a>
                 </div>
                 <div class="nav-item has-dropdown">
                     <a href="whats_new.html"><span data-i18n="community">Community</span> <span class="dot-new"></span></a>

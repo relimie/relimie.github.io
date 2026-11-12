@@ -2,6 +2,19 @@
 
 Die Geschichte bisher: Das hat sich in jeder Version geändert, die neuesten zuerst.
 
+## Version 2.3.1
+
+Hallo Herr Korken! Dieses Update bringt ein neues App-Icon und einen frischen Look für die Bereiche, die du am häufigsten öffnest.
+
+### 🌟 Die Highlights
+- **Hallo Herr Korken!**: Lern **Herrn Korken** auf dem neuen App-Icon kennen. In der App gibt er dir auf dem Atem-Bildschirm ein Zitat mit auf den Weg und zeigt dir in den **Trends**, wie sich dein Konsum, deine Ausgaben und deine Kalorien verändert haben, seit du Relimie nutzt.
+- **Frischer Look für Trends, Gewohnheiten & Tagebuch**: **Trends**, **Gewohnheiten** und das **Konsumtagebuch** haben neue Karten, die du auf einen Blick erfassen kannst, darunter eine klare Zusammenfassung deines Trinkmusters, eine Wochentags-Übersicht sowie Schnellfilter für Status und Tags im Tagebuch.
+- **Persönliche Zahlen ab dem ersten Tag**: Beim Start schätzt Relimie deinen bisherigen Konsum aus deinen Angaben, damit dein Referenzwert und alle Vergleiche vom ersten Tag an funktionieren. Die **Personalisierung** ist übersichtlicher, und der Regler für deinen Referenzwert zeigt jetzt den Richtwert deines Landes und den durchschnittlichen Konsum dort.
+
+### 🛠 Funktionen & Verbesserungen
+- **Aktuelle Daten für 35 Länder**: Aktualisierte Durchschnittswerte, Richtwerte und Getränkepreise für 35 Länder.
+- **Feinschliff beim Design**: Bildschirme und Dialoge passen jetzt besser zu deinem lebendigen Hintergrund.
+
 ## Version 2.3.0
 
 Alkohol tracken muss nicht langweilig sein. Dieses Update bringt Challenges, deine eigene kleine Stadt und lebendige Hintergründe.

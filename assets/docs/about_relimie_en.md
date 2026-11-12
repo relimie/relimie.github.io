@@ -6,7 +6,7 @@ In Relimie, everything revolves around your **[Personal Baseline](faq.html#what-
 
 Tapping your glowing **Orb** shows you where you stand at a glance: **Green** — you're comfortably within your baseline; **Gold** — you're slightly over your limit; **Red** — you should consider pausing for a few days to bring your average back in line. The green signs also show you how many drinks you have avoided so far. You can use this information to adjust your baseline down and **[reduce your consumption step by step](faq.html#how-does-the-baseline-help-me-reduce-my-drinking)**, if you wish.
 
-To help you **[choose your baseline](faq.html#how-do-i-choose-the-right-baseline)**, we provide data from WHO recommendations and average values for your country and gender. These serve as orientation until you find your personal values. Relimie also supports a variety of measurement units, so you can use those you understand best (like grams of pure alcohol or standard US units).
+To help you **[choose your baseline](faq.html#how-do-i-choose-the-right-baseline)**, we provide national health guidelines and average values for your country and gender. These serve as orientation until you find your personal values. Relimie also supports a variety of measurement units, so you can use those you understand best (like grams of pure alcohol or standard US units).
 
 Keep in mind that while baseline-drinking is a powerful helper for controlling your behavior, it won't do the work for you. You need to put in the effort to stick to your baseline and log accurately. Since the baseline is based on aggregation, it needs some time to "kick in" as it collects data. Don't be discouraged if you don't see it change immediately, even though it becomes available right after onboarding.
 
