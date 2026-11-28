@@ -727,6 +727,38 @@ main {
     }
 }
 
+/* Release spotlight (e.g. Mr. Cork icon beside v2.3.1 intro in What's New) */
+.release-spotlight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 16px 0 24px;
+}
+
+.markdown-body .release-spotlight-img {
+    width: 88px;
+    height: 88px;
+    flex-shrink: 0;
+    border-radius: 22%;
+    margin: 0;
+    border: 1px solid rgba(45, 212, 191, 0.35);
+    box-shadow: 0 6px 24px rgba(45, 212, 191, 0.14);
+}
+
+.markdown-body .release-spotlight p {
+    margin: 0;
+}
+
+@media (max-width: 480px) {
+    .release-spotlight {
+        gap: 14px;
+    }
+    .markdown-body .release-spotlight-img {
+        width: 68px;
+        height: 68px;
+    }
+}
+
 /* Compact end-of-article download strip */
 .article-cta {
     margin-top: 40px;

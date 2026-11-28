@@ -4,7 +4,10 @@ Die Geschichte bisher: Das hat sich in jeder Version geändert, die neuesten zue
 
 ## Version 2.3.1
 
-Hallo Herr Korken! Dieses Update bringt ein neues App-Icon und einen frischen Look für die Bereiche, die du am häufigsten öffnest.
+<div class="release-spotlight">
+<img src="../apple-touch-icon.png" alt="Herr Korken – Relimie App-Icon" class="release-spotlight-img" width="88" height="88">
+<p>Hallo Herr Korken! Dieses Update bringt ein neues App-Icon und einen frischen Look für die Bereiche, die du am häufigsten öffnest.</p>
+</div>
 
 ### 🌟 Die Highlights
 - **Hallo Herr Korken!**: Lern **Herrn Korken** auf dem neuen App-Icon kennen. In der App gibt er dir auf dem Atem-Bildschirm ein Zitat mit auf den Weg und zeigt dir in den **Trends**, wie sich dein Konsum, deine Ausgaben und deine Kalorien verändert haben, seit du Relimie nutzt.

@@ -4,7 +4,10 @@ The story so far — here's what changed in each release, newest first.
 
 ## Version 2.3.1
 
-Hello Mr. Cork! This update brings a new app icon and a fresh look for the screens you open most.
+<div class="release-spotlight">
+<img src="../apple-touch-icon.png" alt="Mr. Cork – Relimie app icon" class="release-spotlight-img" width="88" height="88">
+<p>Hello Mr. Cork! This update brings a new app icon and a fresh look for the screens you open most.</p>
+</div>
 
 ### 🌟 Major Highlights
 - **Hello Mr. Cork!**: Meet **Mr. Cork** on the new app icon. Inside the app, he shares grounding quotes on the breathing screen and shows how much your consumption, spending and calories have changed in **Trends** since you started using Relimie.
