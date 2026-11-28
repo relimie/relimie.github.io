@@ -47,9 +47,9 @@ const hubMeta = {
         ru: 'Relimie – Статьи об осознанном употреблении алкоголя',
     },
     description: {
-        en: 'Practical, judgement-free articles on mindful drinking: keeping a drinking diary and alcohol calendar, spotting triggers and cravings, blood alcohol and promille, and alcohol calories.',
-        de: 'Praktische Ratgeber ohne erhobenen Zeigefinger: Trinktagebuch und Alkoholkalender führen, Auslöser und Alkoholverlangen erkennen, Promille-Rechner und Alkohol-Kalorien.',
-        ru: 'Практичные статьи без нотаций: как вести дневник и календарь алкоголя, распознавать триггеры и тягу, считать промилле и калории в алкоголе.',
+        en: 'Practical, judgement-free articles on mindful drinking: drinking diary, alcohol triggers, promille calculator and alcohol calories.',
+        de: 'Praktische Ratgeber ohne erhobenen Zeigefinger: Trinktagebuch, Alkohol-Auslöser, Promille-Rechner und Kalorien in Alkohol.',
+        ru: 'Практичные статьи без нотаций: дневник и календарь алкоголя, триггеры, калькулятор промилле и калории в алкоголе.',
     },
     // Rendered as the hub page intro (H1 + lead paragraph)
     intro: {
@@ -71,9 +71,9 @@ const articles = [
             ru: 'Как вести дневник и календарь алкоголя',
         },
         description: {
-            en: 'Keep a drinking diary and alcohol calendar: free Excel template to download, a filled-in example, how to calculate grams of alcohol, and why the Relimie alcohol tracker app beats paper and spreadsheets.',
-            de: 'Trinktagebuch und Alkoholtagebuch führen: kostenlose Vorlage als Tabelle, ausgefülltes Beispiel, Gramm Alkohol ausrechnen und warum Relimie als Trinktagebuch-App genauer ist als Papier und Strichlisten.',
-            ru: 'Как вести дневник алкоголя и алкокалендарь: бесплатная таблица в Excel, пример расчёта чистого спирта в граммах и удобный учёт в приложении Relimie.',
+            en: 'Keep a drinking diary & alcohol calendar: free Excel template, filled-in example, grams of alcohol formula and why Relimie beats paper.',
+            de: 'Trinktagebuch & Alkoholkalender führen: kostenlose Excel-Vorlage, Beispiel, Gramm Alkohol berechnen und Vorteile einer Trinktagebuch-App.',
+            ru: 'Как вести дневник алкоголя и алкокалендарь: бесплатная таблица в Excel, пример расчёта чистого спирта в граммах и учёт в Relimie.',
         },
         keywords: {
             en: 'drinking diary, alcohol calendar, drink diary, alcohol diary, drinking diary template, alcohol tracker app, grams of pure alcohol',
@@ -92,9 +92,9 @@ const articles = [
             ru: 'Тяга к алкоголю: триггеры и последствия в дневнике',
         },
         description: {
-            en: 'Keep a craving journal for the why behind your drinking: spot your alcohol triggers, write down the morning-after consequences, and turn recurring situations into concrete if-then plans.',
-            de: 'Ein Tagebuch für das Warum hinter dem Trinken: Alkohol-Trigger und Auslöser erkennen, Konsequenzen am Morgen danach festhalten und daraus konkrete Wenn-Dann-Pläne machen.',
-            ru: 'Как распознать триггеры употребления алкоголя с помощью дневника, фиксировать последствия наутро и заранее продумывать конкретные действия по принципу «если — то».',
+            en: 'Keep a craving journal to spot your alcohol triggers, note morning-after consequences and turn recurring urges into concrete if-then plans.',
+            de: 'Ein Tagebuch für das Warum hinter dem Trinken: Alkohol-Trigger erkennen, Konsequenzen am Morgen festhalten und Wenn-Dann-Pläne bauen.',
+            ru: 'Как распознать триггеры алкоголя с помощью дневника, фиксировать последствия наутро и строить планы по принципу «если — то».',
         },
         keywords: {
             en: 'alcohol cravings, drinking triggers, alcohol triggers, urge to drink, craving journal, morning-after consequences, if-then plan drinking',
@@ -113,9 +113,14 @@ const articles = [
             ru: 'Без алкоголя после отпуска: сколько трезвых дней до ориентира?',
         },
         description: {
-            en: 'Back from an all-inclusive week? Work out how many sober days bring your average back to your baseline, log the trip roughly rather than perfectly, and turn the number into your own challenge.',
-            de: 'Zurück aus dem All-inclusive-Urlaub? Rechne aus, wie viele nüchterne Tage deinen Durchschnitt zurück auf deinen Referenzwert bringen, trag den Urlaub grob nach und mach aus der Zahl deine Challenge.',
-            ru: 'После отпуска «всё включено»: посчитай, сколько трезвых дней вернут твой средний к ориентиру, внеси поездку примерно и сделай из цифры свой челлендж.',
+            en: 'Back from an all-inclusive trip? Calculate how many sober days bring your average back to your baseline and turn it into a challenge.',
+            de: 'Zurück aus dem All-inclusive-Urlaub? Rechne aus, wie viele nüchterne Tage deinen Schnitt zurück auf den Referenzwert bringen.',
+            ru: 'После отпуска «всё включено»: посчитай, сколько трезвых дней вернут твой средний к ориентиру, внеси поездку и сделай из этого челлендж.',
+        },
+        keywords: {
+            en: 'sober after vacation, alcohol break after holiday, reset drinking after vacation, sober days challenge, mindful drinking baseline',
+            de: 'alkoholfrei nach Urlaub, Alkoholpause nach Urlaub, Trinkpause berechnen, nüchterne Tage Challenge, Alkoholkonsum reduzieren',
+            ru: 'без алкоголя после отпуска, перерыв от алкоголя, трезвые дни челлендж, снизить алкоголь после отпуска, ориентир потребления',
         },
     },
     {
@@ -129,9 +134,9 @@ const articles = [
             ru: 'Калькулятор промилле: алкоголь в крови и время выведения',
         },
         description: {
-            en: 'A free promille calculator plus the Widmark formula explained: work out your blood alcohol from grams of pure alcohol, see how long until it clears, and read an honest account of how far you can trust the number.',
-            de: 'Kostenloser Promille-Rechner und die Widmark-Formel erklärt: berechne deinen Blutalkohol aus Gramm reinen Alkohols, sieh wie lange der Abbau von Restalkohol dauert, und lies ehrlich, wie weit du der Zahl trauen kannst.',
-            ru: 'Бесплатный калькулятор промилле и формула Видмарка простыми словами: рассчитай алкоголь в крови по граммам чистого спирта, узнай время выведения и насколько можно доверять результату.',
+            en: 'Free promille calculator & Widmark formula: estimate blood alcohol from grams of pure alcohol, see sobering-up time and accuracy limits.',
+            de: 'Kostenloser Promille-Rechner nach Widmark: Blutalkohol aus Gramm Alkohol berechnen, Restalkohol-Abbauzeit sehen und Genauigkeit verstehen.',
+            ru: 'Бесплатный калькулятор промилле по формуле Видмарка: рассчитай алкоголь в крови по граммам спирта и узнай время выведения.',
         },
         keywords: {
             en: 'promille calculator, blood alcohol calculator, BAC calculator, Widmark formula, how long until sober, alcohol elimination time',
@@ -149,9 +154,14 @@ const articles = [
             ru: 'Много ли я пью? Средний уровень алкоголя по странам',
         },
         description: {
-            en: 'Am I drinking too much? See the average daily alcohol intake by country, how it compares to the recommended limits, and how to find where you stand. Just the numbers, so you can decide for yourself.',
-            de: 'Trinke ich zu viel? Sieh dir den durchschnittlichen Alkoholkonsum pro Tag nach Land an, wie er zur empfohlenen Grenze steht und wie du herausfindest, wo du liegst. Einfach die Zahlen, den Rest entscheidest du.',
-            ru: 'Много ли я пью? Посмотри средний уровень алкоголя в день по странам, как он соотносится с рекомендуемыми пределами и как понять, где ты. Только цифры, а выводы за тобой.',
+            en: 'Am I drinking too much? Compare daily alcohol intake by country with recommended limits and see where you stand — just the numbers.',
+            de: 'Trinke ich zu viel? Vergleiche den täglichen Alkoholkonsum nach Land mit den Richtwerten und finde heraus, wo du selbst stehst.',
+            ru: 'Много ли я пью? Сравни средний уровень алкоголя в день по странам с рекомендациями и пойми, где находишься ты.',
+        },
+        keywords: {
+            en: 'am I drinking too much, average alcohol consumption by country, recommended alcohol limit, daily grams of alcohol, moderate drinking',
+            de: 'trinke ich zu viel, durchschnittlicher Alkoholkonsum Deutschland, Alkohol Richtwert Gramm pro Tag, Alkohol Grenze, moderat trinken',
+            ru: 'много ли я пью, норма алкоголя в день, средний уровень алкоголя по странам, сколько грамм алкоголя безопасно, умеренное употребление',
         },
     },
     {
@@ -165,9 +175,9 @@ const articles = [
             ru: 'Калории в алкоголе: калькулятор и таблица для пива, вина и водки',
         },
         description: {
-            en: 'Calculate calories in beer, wine, prosecco, vodka, gin, rum and cocktails with our interactive alcohol calorie calculator (ml & fl oz) plus a per-100 ml and bottle chart.',
-            de: 'Wie viele Kalorien hat Alkohol? Mit unserem Alkohol-Kalorien-Rechner (ml & fl oz) und der Tabelle pro 100 ml, Glas und Flasche für Bier, Wein, Sekt, Prosecco, Wodka, Gin & Rum.',
-            ru: 'Сколько калорий в пиве, вине, игристом, водке, джине, роме и коктейлях? Интерактивный калькулятор калорий алкоголя и таблица на 100 мл, бокал и бутылку.',
+            en: 'Interactive alcohol calorie calculator (ml & fl oz) plus per-100 ml and bottle chart for beer, wine, prosecco, vodka, gin, rum & cocktails.',
+            de: 'Alkohol-Kalorien-Rechner (ml & fl oz) und Tabelle pro 100 ml, Glas und Flasche für Bier, Wein, Sekt, Prosecco, Wodka, Gin & Rum.',
+            ru: 'Калькулятор калорий алкоголя (мл и fl oz) и таблица на 100 мл, бокал и бутылку для пива, вина, просекко, водки, джина и коктейлей.',
         },
         keywords: {
             en: 'calories in alcohol, alcohol calorie calculator, beer calories, wine calories, vodka calories, gin calories, lowest calorie alcohol',
@@ -255,35 +265,35 @@ const getPageDescription = (page, lang) => {
     if (page === ARTICLE_HUB_SLUG) return hubMeta.description[lang] || hubMeta.description.en;
     const desc = {
         en: {
-            index: 'Mindful drinking & alcohol tracker app: free drinking diary and alcohol calendar, calorie and spending logging, trigger journal. Private by design — no account, no cloud.',
+            index: 'Mindful drinking & alcohol tracker app: free drinking diary, calendar, calories, spending & trigger journal. Private — no account, no cloud.',
             guide: 'How to track alcohol intake and build better drinking habits — complete guide to Relimie: baseline setup, drink logging, alcohol diary, blood alcohol estimate.',
             faq: 'Relimie FAQ: tracking alcohol, setting a baseline, Dry January and sober-curious goals, managing cravings, and staying private.',
             cravings: 'Stop alcohol cravings in real time with guided 4-7-8 breathing. A free mindfulness tool built into Relimie — no premium needed.',
             privacy: 'Relimie privacy policy. All your data stays on your device. No cloud storage, no third-party access, no tracking. Ever.',
             terms: 'Terms of service for Relimie — the mindful drinking and alcohol tracking app.',
             impressum: 'Legal disclosure and contact information for Relimie.',
-            whats_new: "What's new in Relimie v2.3.1 — meet Mr. Cork on the new app icon, redesigned Trends, Habits and Diary cards, personal numbers from day one, and updated data for 35 countries.",
+            whats_new: "What's new in Relimie v2.3.1 — Mr. Cork on the new app icon, redesigned Trends, Habits & Diary cards, and updated data for 35 countries.",
             videos: 'Video guides for Relimie — tutorials on setting your baseline, logging drinks, and using the Cravings Breaker.',
             support: 'Get support for Relimie. Contact us for help with the mindful drinking tracker app.',
             votes: 'Vote on upcoming features for Relimie — help shape the future of the mindful drinking companion app.',
             privacy_web: 'Website privacy notice for relimie.com — no cookies, no tracking scripts, no personal data collected.',
-            cooperation: 'Partner with Relimie. We collaborate with influencers in the alcohol-reduction space and anyone who wants to recommend our mindful drinking app. Email partners@relimie.com.',
+            cooperation: 'Partner with Relimie. We collaborate with mindful-drinking creators and anyone recommending our app. Email partners@relimie.com.',
             story: 'The story behind Relimie: how one number, average daily alcohol in grams, grew into a mindful drinking app built by an indie developer.',
         },
         de: {
-            index: 'Achtsam trinken & Alkohol reduzieren ohne starre Regeln: kostenloses Trinktagebuch und Alkoholkalender, Auslöser-, Kalorien- und Ausgaben-Tracking. Kein Account, keine Cloud.',
+            index: 'Achtsam trinken & Alkohol reduzieren: kostenloses Trinktagebuch, Alkoholkalender, Trigger-, Kalorien- & Ausgaben-Tracking. Ohne Account.',
             guide: 'Alkoholkonsum kontrollieren Schritt für Schritt: Baseline einstellen, Getränke loggen, Alkohol-Tagebuch führen, Promille schätzen und Heißhunger stoppen.',
             faq: 'Häufige Fragen zu Alkohol-Tracking, Baseline, Dry January, achtsamem und sober-curious Trinken, Heißhunger-Stopper und Datenschutz.',
             cravings: 'Alkoholverlangen sofort stoppen: die 4-7-8-Atemtechnik als mentaler Reset. Kostenlos in Relimie, der App für achtsames Trinken.',
             privacy: 'Datenschutzerklärung für Relimie. Alle Daten bleiben auf deinem Gerät. Kein Cloud-Speicher, kein Tracking.',
             terms: 'Nutzungsbedingungen für Relimie — den achtsamen Trink-Begleiter und Alkohol-Tracker.',
             impressum: 'Impressum für Relimie — gesetzliche Pflichtangaben und Kontaktinformationen.',
-            whats_new: 'Neu in Relimie v2.3.1 — Herr Korken auf dem neuen App-Icon, neue Karten in Trends, Gewohnheiten und Tagebuch, persönliche Zahlen ab dem ersten Tag und aktuelle Daten für 35 Länder.',
+            whats_new: 'Neu in Relimie v2.3.1 — Herr Korken auf dem neuen App-Icon, frische Karten in Trends, Gewohnheiten & Tagebuch und Daten für 35 Länder.',
             videos: 'Video-Anleitungen für Relimie — Tutorials zu Baseline, Getränken und Heißhunger-Stopper.',
-            support: 'Support für Relimie — Kontakt bei Fragen zur App.',
+            support: 'Support für Relimie — Kontakt und schnelle Hilfe bei Fragen rund um die achtsame Alkohol-Tracker-App.',
             votes: 'Stimme über neue Funktionen für Relimie ab — gestalte die Zukunft der App mit.',
             privacy_web: 'Website-Datenschutz für relimie.com — keine Cookies, kein Tracking.',
-            cooperation: 'Kooperiere mit Relimie. Wir arbeiten mit Influencern im Bereich Alkoholreduktion und allen, die unsere achtsame Trink-App weiterempfehlen möchten. partners@relimie.com.',
+            cooperation: 'Kooperiere mit Relimie: Wir arbeiten mit Creatorn im Bereich Alkoholreduktion und Partnern zusammen. Kontakt: partners@relimie.com.',
             story: 'Die Geschichte hinter Relimie: wie aus einer einzigen Zahl, dem täglichen Alkohol-Durchschnitt in Gramm, eine achtsame Trink-App eines Indie-Entwicklers wurde.',
         },
         ru: {
@@ -294,7 +304,7 @@ const getPageDescription = (page, lang) => {
             privacy: 'Политика конфиденциальности Relimie. Все данные хранятся только на устройстве. Никаких облаков, никакого отслеживания.',
             terms: 'Условия использования Relimie — осознанного помощника для контроля употребления алкоголя.',
             impressum: 'Юридическая информация и контактные данные Relimie.',
-            whats_new: 'Что нового в Relimie v2.3.1 — Господин Пробкин на новой иконке, обновлённые карточки в Тенденциях, Привычках и Дневнике, личные показатели с первого дня и данные для 35 стран.',
+            whats_new: 'Что нового в Relimie v2.3.1 — Господин Пробкин на новой иконке, обновлённые карточки в Тенденциях и Дневнике и данные для 35 стран.',
             videos: 'Видеогиды по Relimie — уроки по настройке базовой линии, ведению журнала и борьбе с тягой.',
             support: 'Поддержка Relimie — свяжись с нами по вопросам работы приложения.',
             votes: 'Голосуй за новые функции Relimie — помоги сформировать будущее приложения.',
