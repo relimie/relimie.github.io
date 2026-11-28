@@ -694,6 +694,67 @@ main {
     color: var(--accent-teal);
 }
 
+.sticky-legal-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+}
+
+.sticky-stores {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-left: 20px;
+    border-left: 1px solid var(--glass-border);
+}
+
+.sticky-stores .store-badge {
+    height: 28px;
+}
+
+.sticky-stores .store-badge.google {
+    height: 42px;
+    margin: -6.9px;
+}
+
+@media (max-width: 768px) {
+    .sticky-stores {
+        border-left: none;
+        padding-left: 0;
+    }
+}
+
+/* Compact end-of-article download strip */
+.article-cta {
+    margin-top: 40px;
+    padding-top: 28px;
+    border-top: 1px solid var(--glass-border);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+}
+
+.article-cta-text {
+    margin: 0;
+    font-size: 15px;
+    color: var(--text-secondary);
+    max-width: 520px;
+}
+
+.article-cta .store-badge {
+    height: 40px;
+}
+
+.article-cta .store-badge.google {
+    height: 60px;
+    margin: -9.8px;
+}
+
 /* Shared store/badge styles */
 .store-section {
     display: flex;
@@ -1452,8 +1513,20 @@ main {
     .store-badge { height: 40px; }
     .store-badge.google { height: 60px; margin: -9.8px; }
 
+    .article-cta .store-badge { height: 36px; }
+    .article-cta .store-badge.google { height: 54px; margin: -8.8px; }
+
     .sticky-cta {
         gap: 6px 14px;
+    }
+
+    .sticky-legal-links {
+        gap: 6px 14px;
+    }
+
+    .sticky-stores {
+        border-left: none;
+        padding-left: 0;
     }
 
     .sticky-cta a {

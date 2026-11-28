@@ -13,7 +13,7 @@ const APP_VERSION = '2.3.1';
 // to refetch assets. Bump on ANY deploy that changes style.css / script.js / translations.js
 // (otherwise a stale translations.js can leave the old copy/banner showing). Not user-visible,
 // so it does not need to match APP_VERSION — use a build tag or date.
-const ASSET_VERSION = '20261128b';
+const ASSET_VERSION = '20261128c';
 // Store listings and the official badge images. Apple's badge is an SVG served by
 // Apple; Google's is the official Play badge PNG (English is used on all three
 // languages, matching the English-only Apple badge).
@@ -953,6 +953,25 @@ const storeBadgeHtml = `
 // "Back to top" link appended to each landing section's text column
 const backToTopHtml = `<a href="#home-hero" class="back-to-top" data-i18n="backToTop">↑ Back to top</a>`;
 
+// Compact end-of-article download strip (appended inside .page-card on every article).
+const ARTICLE_CTA_STRINGS = {
+    en: 'Track drinks, calories and promille privately on your phone — no account, no cloud.',
+    de: 'Tracke Getränke, Kalorien und Promille privat auf deinem Smartphone — ohne Account, ohne Cloud.',
+    ru: 'Учитывай напитки, калории и промилле приватно на телефоне — без аккаунта и облака.',
+};
+
+function buildArticleCta(lang) {
+    const text = ARTICLE_CTA_STRINGS[lang] || ARTICLE_CTA_STRINGS.en;
+    return `
+            <div class="article-cta">
+                <p class="article-cta-text">${text}</p>
+                <div class="store-section">
+                    ${iosBadgeHtml}
+                    ${androidBadgeHtml}
+                </div>
+            </div>`;
+}
+
 function getTemplate(lang, pageName, isIndex, bodyContent) {
     const title = getPageTitleFull(pageName, lang);
     const description = getPageDescription(pageName, lang);
@@ -1082,7 +1101,7 @@ function getTemplate(lang, pageName, isIndex, bodyContent) {
         <div class="glass-card page-card">
             <article id="content" class="markdown-body">
                 ${bodyContent}
-            </article>
+            </article>${isArticle ? buildArticleCta(lang) : ''}
         </div>
     `;
 
@@ -1194,13 +1213,19 @@ ${getSchemaOrg(lang, pageName, isIndex)}
         <p class="copyright">&copy; 2026 Relimie</p>
     </footer>
 
-    <!-- Sticky legal bar — keeps the required legal links reachable from any
-         scroll position (shown whenever the footer is out of view, all pages) -->
+    <!-- Sticky bottom bar — legal links on every page, plus compact store
+         badges on content/article pages (shown whenever the footer is out of view) -->
     <nav class="sticky-cta" id="sticky-cta" aria-label="Legal links">
-        <a href="terms.html" data-i18n="terms">Terms of Service</a>
-        <a href="privacy.html" data-i18n="privacy">Privacy Policy</a>
-        <a href="privacy_web.html" data-i18n="websitePrivacy">Website Privacy</a>
-        <a href="impressum.html" data-i18n="impressum">Impressum</a>
+        <div class="sticky-legal-links">
+            <a href="terms.html" data-i18n="terms">Terms of Service</a>
+            <a href="privacy.html" data-i18n="privacy">Privacy Policy</a>
+            <a href="privacy_web.html" data-i18n="websitePrivacy">Website Privacy</a>
+            <a href="impressum.html" data-i18n="impressum">Impressum</a>
+        </div>${(!isIndex && !isNoIndex) ? `
+        <div class="sticky-stores">
+            ${iosBadgeHtml}
+            ${androidBadgeHtml}
+        </div>` : ''}
     </nav>
 
     <script src="../assets/js/translations.js?v=${ASSET_VERSION}"></script>
