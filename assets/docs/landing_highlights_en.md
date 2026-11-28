@@ -1,3 +1,9 @@
+### Promille Calculator
+See an estimated blood alcohol level from your logged drinks and how long your body needs to clear it, or try the free calculator right here.
+
+### Alcohol Calorie Calculator
+Pick a drink and slide to your amount in ml or fl oz to see the calories and pure alcohol in grams, or compare wine, beer and spirits.
+
 ### Made for Self-Confident Individuals
 For those who enjoy a fine glass and want to keep it a pleasure: in moderation, mindfully, and free of guilt or judgment.
 
@@ -15,6 +21,3 @@ From a simple overview to deep trends and a full-screen chart, see exactly as mu
 
 ### Challenges That Build Your Town
 Small, reachable goals tailored to where you are right now — and every challenge you master adds a new building to your own little town.
-
-### Blood Alcohol Estimate
-See an estimated per mille level from your logged drinks and how long your body needs to clear it, or try the calculator right here.

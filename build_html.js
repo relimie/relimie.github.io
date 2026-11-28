@@ -13,7 +13,7 @@ const APP_VERSION = '2.3.1';
 // to refetch assets. Bump on ANY deploy that changes style.css / script.js / translations.js
 // (otherwise a stale translations.js can leave the old copy/banner showing). Not user-visible,
 // so it does not need to match APP_VERSION — use a build tag or date.
-const ASSET_VERSION = '20261128a';
+const ASSET_VERSION = '20261128b';
 // Store listings and the official badge images. Apple's badge is an SVG served by
 // Apple; Google's is the official Play badge PNG (English is used on all three
 // languages, matching the English-only Apple badge).
@@ -644,30 +644,32 @@ function buildCarousel(sectionNum) {
 }
 
 // Inline SVG icons for the home value grid, one per card (in markdown order).
-// stroke="currentColor" so CSS tints them teal. Order: companion compass,
-// baseline/control, diary, cravings breath, analytics, challenges trophy,
-// promille gauge.
+// stroke="currentColor" so CSS tints them teal. Order: promille gauge,
+// calorie flame, companion compass, baseline/control, diary, cravings breath,
+// analytics, challenges trophy.
 const HIGHLIGHT_ICONS = [
+    '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l3.5-3.5"/><path d="M20.3 18a9 9 0 1 0-16.6 0"/><path d="M4 18h16"/><circle cx="12" cy="15" r="1.5"/></svg>',
+    '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-3 7-7 0-3-2-5.5-3.5-7.5-.4 1.5-1.4 2.5-2.5 2.5 1-3.5-.5-7-3-8.5 0 3.5-2.5 5.5-4 8-1 1.7-1 3.5-1 5.5 0 4 3 7 7 7z"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2.2 4.8-4.8 2.2 2.2-4.8z"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h11a1 1 0 0 1 1 1v15H7a2 2 0 0 1-2-2V6a2 2 0 0 1 1-1.7"/><path d="M9 9h6M9 13h4"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h9a2.5 2.5 0 1 0-2.5-2.5"/><path d="M3 12h13a2.5 2.5 0 1 1-2.5 2.5"/><path d="M3 16h7a2 2 0 1 1-2 2"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><rect x="5" y="11" width="3" height="7" rx="1"/><rect x="10.5" y="6" width="3" height="12" rx="1"/><rect x="16" y="13" width="3" height="5" rx="1"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H4v2a3 3 0 0 0 3 3"/><path d="M17 6h3v2a3 3 0 0 1-3 3"/></svg>',
-    '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l3.5-3.5"/><path d="M20.3 18a9 9 0 1 0-16.6 0"/><path d="M4 18h16"/><circle cx="12" cy="15" r="1.5"/></svg>',
 ];
 
 // Target for each value card (matches HIGHLIGHT_ICONS / markdown order):
-// logging -> baseline -> diary -> cravings -> analytics -> challenges (guide) -> promille calculator.
+// promille calculator -> calorie calculator -> logging -> baseline -> diary -> cravings -> analytics -> challenges (guide).
 // Entries may be a string or a per-language map { en, de, ru }.
 const HIGHLIGHT_LINKS = [
+    'promille-calculator.html',
+    'calories-in-alcohol.html',
     '#ls-logging',
     '#ls-hero',
     '#ls-diary',
     '#ls-cravings',
     '#ls-analytics',
     { en: 'guide.html#6-challenges', de: 'guide.html#6-challenges', ru: 'guide.html#6-вызовы' },
-    'promille-calculator.html',
 ];
 
 // Build the home value grid from assets/docs/landing_highlights_<lang>.md.
@@ -1149,8 +1151,13 @@ ${getSchemaOrg(lang, pageName, isIndex)}
                         <a href="support.html" data-i18n="support">Support</a>
                     </div>
                 </div>
-                <div class="nav-item">
+                <div class="nav-item has-dropdown">
                     <a href="articles.html" data-i18n="articles">Articles</a>
+                    <div class="dropdown-menu">
+                        <a href="promille-calculator.html" data-i18n="promilleCalc">Promille Calculator</a>
+                        <a href="calories-in-alcohol.html" data-i18n="calorieCalc">Calorie Calculator</a>
+                        <a href="articles.html" data-i18n="allArticles">All Articles</a>
+                    </div>
                 </div>
                 <div class="nav-item">
                     <a href="cooperation.html" data-i18n="cooperation">Cooperation</a>

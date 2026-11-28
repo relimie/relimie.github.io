@@ -1,3 +1,9 @@
+### Promille-Rechner
+Sieh aus deinen erfassten Drinks eine Promille-Schätzung und die Zeit bis zum Abbau oder probiere den kostenlosen Rechner direkt hier aus.
+
+### Alkohol-Kalorien-Rechner
+Wähl ein Getränk und stell die Menge in ml oder fl oz ein — mit Kalorien, reinem Alkohol in Gramm und Vergleichstabelle für Bier, Wein & Spirituosen.
+
 ### Für selbstbewusste Genießer gemacht
 Für alle, die ein edles Tröpfchen genießen und es maßvoll und achtsam halten möchten, ganz ohne Schuldgefühle oder Urteil.
 
@@ -15,6 +21,3 @@ Vom einfachen Überblick bis zu tiefen Trends und dem Vollbild-Diagramm: sieh ge
 
 ### Challenges, die deine Stadt bauen
 Kleine, gut erreichbare Ziele passend zu deiner aktuellen Lage: Jede gemeisterte Challenge lässt deine eigene kleine Stadt weiter wachsen.
-
-### Promille-Rechner
-Sieh aus deinen erfassten Drinks eine Promille-Schätzung und die Zeit bis zum Abbau oder probiere den Rechner direkt hier aus.
