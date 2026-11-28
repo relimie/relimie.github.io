@@ -1068,11 +1068,85 @@ main {
     color: var(--text-secondary);
 }
 
+/* ── Alcohol calorie calculator extensions (reuses .bac-calc shell) ───────── */
+.cal-calc-grid {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 16px 20px;
+    align-items: end;
+}
+
+.cal-unit-toggle {
+    display: inline-flex;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 3px;
+    gap: 4px;
+}
+
+.cal-unit-btn {
+    padding: 7px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: transparent;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.cal-unit-btn.active {
+    background: var(--accent-teal);
+    color: #0F172A;
+}
+
+.cal-unit-btn:focus-visible,
+.cal-preset-btn:focus-visible {
+    outline: 2px solid var(--accent-teal);
+    outline-offset: 2px;
+}
+
+.cal-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.cal-preset-btn {
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.cal-preset-btn:hover {
+    color: var(--text-primary);
+    border-color: rgba(45, 212, 191, 0.5);
+}
+
+.cal-preset-btn.active {
+    color: var(--accent-teal);
+    background: rgba(45, 212, 191, 0.14);
+    border-color: rgba(45, 212, 191, 0.65);
+}
+
 @media (max-width: 640px) {
     .bac-calc {
         padding: 22px 20px;
     }
-    .bac-calc-grid {
+    .bac-calc-grid,
+    .cal-calc-grid {
         grid-template-columns: 1fr;
     }
     .bac-calc-results {

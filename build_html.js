@@ -13,7 +13,7 @@ const APP_VERSION = '2.3.1';
 // to refetch assets. Bump on ANY deploy that changes style.css / script.js / translations.js
 // (otherwise a stale translations.js can leave the old copy/banner showing). Not user-visible,
 // so it does not need to match APP_VERSION — use a build tag or date.
-const ASSET_VERSION = '20261112b';
+const ASSET_VERSION = '20261128a';
 // Store listings and the official badge images. Apple's badge is an SVG served by
 // Apple; Google's is the official Play badge PNG (English is used on all three
 // languages, matching the English-only Apple badge).
@@ -108,9 +108,9 @@ const articles = [
         modified: '2026-09-04',
         faq: true,
         title: {
-            en: 'Relimie – Sober After Vacation: How Many Sober Days Bring You Back?',
-            de: 'Relimie – Alkoholfrei nach dem Urlaub: Wie viele nüchterne Tage bis zum Referenzwert?',
-            ru: 'Relimie – Без алкоголя после отпуска: сколько трезвых дней до ориентира?',
+            en: 'Sober After Vacation: How Many Sober Days Bring You Back?',
+            de: 'Alkoholfrei nach dem Urlaub: Wie viele nüchterne Tage bis zum Referenzwert?',
+            ru: 'Без алкоголя после отпуска: сколько трезвых дней до ориентира?',
         },
         description: {
             en: 'Back from an all-inclusive week? Work out how many sober days bring your average back to your baseline, log the trip roughly rather than perfectly, and turn the number into your own challenge.',
@@ -121,17 +121,22 @@ const articles = [
     {
         slug: 'promille-calculator',
         published: '2026-08-10',
-        modified: '2026-08-10',
+        modified: '2026-11-28',
         faq: true,
         title: {
-            en: "Relimie – Promille Calculator: Blood Alcohol and How Long Until You're Sober",
-            de: 'Relimie – Promille-Rechner: Wie viel Promille hast du und wann bist du wieder nüchtern?',
-            ru: 'Relimie – Калькулятор промилле: сколько алкоголя в крови и когда ты снова трезв',
+            en: "Promille Calculator: Blood Alcohol & How Long Until You're Sober",
+            de: 'Promille-Rechner: Blutalkohol & Abbauzeit nach Widmark berechnen',
+            ru: 'Калькулятор промилле: алкоголь в крови и время выведения',
         },
         description: {
             en: 'A free promille calculator plus the Widmark formula explained: work out your blood alcohol from grams of pure alcohol, see how long until it clears, and read an honest account of how far you can trust the number.',
             de: 'Kostenloser Promille-Rechner und die Widmark-Formel erklärt: berechne deinen Blutalkohol aus Gramm reinen Alkohols, sieh wie lange der Abbau von Restalkohol dauert, und lies ehrlich, wie weit du der Zahl trauen kannst.',
             ru: 'Бесплатный калькулятор промилле и формула Видмарка простыми словами: рассчитай алкоголь в крови по граммам чистого спирта, узнай время выведения и насколько можно доверять результату.',
+        },
+        keywords: {
+            en: 'promille calculator, blood alcohol calculator, BAC calculator, Widmark formula, how long until sober, alcohol elimination time',
+            de: 'Promille-Rechner, Promillerechner, Blutalkohol berechnen, Widmark-Formel, Alkoholabbau Rechner, Restalkohol berechnen, wann wieder nüchtern',
+            ru: 'калькулятор промилле, алкоголь в крови, формула Видмарка, время выведения алкоголя, сколько промилле, когда можно за руль',
         },
     },
     {
@@ -139,9 +144,9 @@ const articles = [
         published: '2026-07-27',
         modified: '2026-07-27',
         title: {
-            en: 'Relimie – Am I Drinking Too Much?',
-            de: 'Relimie – Trinke ich zu viel?',
-            ru: 'Relimie – Много ли я пью?',
+            en: 'Am I Drinking Too Much? Daily Alcohol Intake by Country',
+            de: 'Trinke ich zu viel? Alkoholkonsum pro Tag im Vergleich',
+            ru: 'Много ли я пью? Средний уровень алкоголя по странам',
         },
         description: {
             en: 'Am I drinking too much? See the average daily alcohol intake by country, how it compares to the recommended limits, and how to find where you stand. Just the numbers, so you can decide for yourself.',
@@ -152,16 +157,22 @@ const articles = [
     {
         slug: 'calories-in-alcohol',
         published: '2026-07-21',
-        modified: '2026-07-21',
+        modified: '2026-11-28',
+        faq: true,
         title: {
-            en: 'Relimie – How Many Calories Are in Alcohol? Wine, Beer & Spirits',
-            de: 'Relimie – Wie viele Kalorien hat Alkohol? Wein, Bier & Spirituosen',
-            ru: 'Relimie – Сколько калорий в алкоголе? Вино, пиво и крепкие напитки',
+            en: 'Alcohol Calorie Calculator & Chart: Wine, Beer, Vodka & Spirits',
+            de: 'Kalorien in Alkohol: Rechner & Tabelle für Bier, Wein, Sekt & Wodka',
+            ru: 'Калории в алкоголе: калькулятор и таблица для пива, вина и водки',
         },
         description: {
-            en: 'How many calories are in wine, beer and spirits? A clear comparison of alcohol calories, why they add up, and how to track them without giving up the glass you enjoy.',
-            de: 'Wie viele Kalorien haben Wein, Bier und Spirituosen? Ein klarer Vergleich der Alkohol-Kalorien, warum sie sich summieren und wie du sie trackst, ohne aufs Glas zu verzichten.',
-            ru: 'Сколько калорий в вине, пиве и крепких напитках? Понятное сравнение калорий в алкоголе и как их отслеживать, не отказываясь от любимого бокала.',
+            en: 'Calculate calories in beer, wine, prosecco, vodka, gin, rum and cocktails with our interactive alcohol calorie calculator (ml & fl oz) plus a per-100 ml and bottle chart.',
+            de: 'Wie viele Kalorien hat Alkohol? Mit unserem Alkohol-Kalorien-Rechner (ml & fl oz) und der Tabelle pro 100 ml, Glas und Flasche für Bier, Wein, Sekt, Prosecco, Wodka, Gin & Rum.',
+            ru: 'Сколько калорий в пиве, вине, игристом, водке, джине, роме и коктейлях? Интерактивный калькулятор калорий алкоголя и таблица на 100 мл, бокал и бутылку.',
+        },
+        keywords: {
+            en: 'calories in alcohol, alcohol calorie calculator, beer calories, wine calories, vodka calories, gin calories, lowest calorie alcohol',
+            de: 'Kalorien Alkohol, Alkohol Kalorien Rechner, Bier Kalorien, Wein Kalorien, Sekt Kalorien, Prosecco Kalorien, Wodka Kalorien, Gin Kalorien, welcher Alkohol hat die wenigsten Kalorien',
+            ru: 'калории в алкоголе, калькулятор калорий алкоголя, калорийность пива, калорийность вина, калорийность водки, сколько калорий в алкоголе',
         },
     },
 ];
@@ -781,6 +792,140 @@ function buildBacCalculator(lang) {
 </div>`;
 }
 
+// ── Alcohol calorie calculator widget ────────────────────────────────────────
+// Injected into article markdown wherever the token [[CALORIE_CALCULATOR]] appears.
+// Drink parameters live on each <option> as data-* attributes so script.js has no
+// duplicated table; static labels are baked per language here (same pattern as BAC).
+const CAL_CALC_DRINKS = [
+    { id: 'beer_lager',    kcal100: 43,  abv: 5.0,  defaultMl: 500, maxMl: 1500, stepMl: 10, presets: '100,330,500,1000',
+      label: { en: 'Beer (lager / pilsner, 5%)',      de: 'Bier (Pils / Lager, 5 %)',         ru: 'Пиво (лагер / пилснер, 5 %)' } },
+    { id: 'beer_wheat',    kcal100: 48,  abv: 5.4,  defaultMl: 500, maxMl: 1500, stepMl: 10, presets: '100,330,500,1000',
+      label: { en: 'Wheat beer (5.4%)',               de: 'Weizenbier (5,4 %)',               ru: 'Пшеничное пиво (5,4 %)' } },
+    { id: 'beer_light',    kcal100: 30,  abv: 3.5,  defaultMl: 330, maxMl: 1500, stepMl: 10, presets: '100,330,500,1000',
+      label: { en: 'Light beer (3.5%)',               de: 'Leichtbier (3,5 %)',               ru: 'Лёгкое пиво (3,5 %)' } },
+    { id: 'white_wine',    kcal100: 72,  abv: 12.0, defaultMl: 175, maxMl: 1000, stepMl: 5,  presets: '100,175,250,750',
+      label: { en: 'Dry white wine (12%)',            de: 'Trockener Weißwein (12 %)',        ru: 'Сухое белое вино (12 %)' } },
+    { id: 'red_wine',      kcal100: 82,  abv: 13.0, defaultMl: 175, maxMl: 1000, stepMl: 5,  presets: '100,175,250,750',
+      label: { en: 'Red wine (13%)',                  de: 'Rotwein (13 %)',                   ru: 'Красное вино (13 %)' } },
+    { id: 'rose_wine',     kcal100: 75,  abv: 12.0, defaultMl: 175, maxMl: 1000, stepMl: 5,  presets: '100,175,250,750',
+      label: { en: 'Rosé wine (12%)',                 de: 'Roséwein (12 %)',                  ru: 'Розовое вино (12 %)' } },
+    { id: 'prosecco',      kcal100: 72,  abv: 11.5, defaultMl: 125, maxMl: 1000, stepMl: 5,  presets: '100,125,200,750',
+      label: { en: 'Prosecco / Champagne (11.5%)',    de: 'Sekt / Prosecco / Champagner (11,5 %)', ru: 'Просекко / игристое / шампанское (11,5 %)' } },
+    { id: 'vodka',         kcal100: 222, abv: 40.0, defaultMl: 40,  maxMl: 700,  stepMl: 5,  presets: '20,40,100,700',
+      label: { en: 'Vodka (40%)',                     de: 'Wodka (40 %)',                     ru: 'Водка (40 %)' } },
+    { id: 'gin',           kcal100: 222, abv: 40.0, defaultMl: 40,  maxMl: 700,  stepMl: 5,  presets: '20,40,100,700',
+      label: { en: 'Gin (40%)',                       de: 'Gin (40 %)',                       ru: 'Джин (40 %)' } },
+    { id: 'whisky',        kcal100: 225, abv: 40.0, defaultMl: 40,  maxMl: 700,  stepMl: 5,  presets: '20,40,100,700',
+      label: { en: 'Whisky / Whiskey (40%)',          de: 'Whisky / Whiskey (40 %)',          ru: 'Виски (40 %)' } },
+    { id: 'rum',           kcal100: 225, abv: 40.0, defaultMl: 40,  maxMl: 700,  stepMl: 5,  presets: '20,40,100,700',
+      label: { en: 'Rum (40%)',                       de: 'Rum (40 %)',                       ru: 'Ром (40 %)' } },
+    { id: 'gin_tonic',     kcal100: 62,  abv: 8.0,  defaultMl: 200, maxMl: 1000, stepMl: 10, presets: '100,200,300,500',
+      label: { en: 'Gin & Tonic (regular tonic)',     de: 'Gin Tonic (normales Tonic)',       ru: 'Джин-тоник (обычный тоник)' } },
+    { id: 'aperol_spritz', kcal100: 78,  abv: 8.0,  defaultMl: 200, maxMl: 1000, stepMl: 10, presets: '100,200,300,500',
+      label: { en: 'Aperol Spritz (~8%)',             de: 'Aperol Spritz (ca. 8 %)',          ru: 'Апероль Шприц (~8 %)' } },
+    { id: 'cocktail',      kcal100: 145, abv: 12.0, defaultMl: 200, maxMl: 1000, stepMl: 10, presets: '100,200,300,500',
+      label: { en: 'Margarita / mixed cocktail',      de: 'Margarita / Mix-Cocktail',         ru: 'Маргарита / коктейль' } },
+    { id: 'cream_liqueur', kcal100: 327, abv: 17.0, defaultMl: 50,  maxMl: 700,  stepMl: 5,  presets: '20,50,100,700',
+      label: { en: 'Cream liqueur (17%)',             de: 'Sahnelikör (17 %)',                ru: 'Сливочный ликёр (17 %)' } },
+];
+
+const CAL_CALC_STRINGS = {
+    en: {
+        title: 'Alcohol calorie calculator',
+        lead: 'Pick a drink and slide to your amount in ml or US fl oz. Quick presets cover a glass, a 100 ml reference and a full bottle.',
+        drink: 'Drink',
+        unit: 'Unit',
+        amount: 'Amount',
+        totalLabel: 'Estimated calories',
+        perUnit100: 'Per 100 ml',
+        perUnitOz: 'Per fl oz',
+        pureAlcohol: 'Pure alcohol',
+        unitKcal: 'kcal',
+        unitMl: 'ml',
+        unitOz: 'fl oz',
+        unitG: 'g',
+        bottle: 'Bottle',
+        note: 'Approximate values based on typical ABV and residual sugar. Sweet wines, craft beers and sugary mixers can be noticeably higher.',
+    },
+    de: {
+        title: 'Alkohol-Kalorien-Rechner',
+        lead: 'Wähl ein Getränk und stell die Menge per Schieberegler in ml oder fl oz ein. Mit den Schnell-Buttons springst du direkt zu 100 ml, Glas oder ganzer Flasche.',
+        drink: 'Getränk',
+        unit: 'Einheit',
+        amount: 'Menge',
+        totalLabel: 'Geschätzte Kalorien',
+        perUnit100: 'Pro 100 ml',
+        perUnitOz: 'Pro fl oz',
+        pureAlcohol: 'Reiner Alkohol',
+        unitKcal: 'kcal',
+        unitMl: 'ml',
+        unitOz: 'fl oz',
+        unitG: 'g',
+        bottle: 'Flasche',
+        note: 'Näherungswerte auf Basis typischer Alkoholgehalte und Restzucker. Liebliche Weine, Craft-Biere und süße Filler können deutlich höher liegen.',
+    },
+    ru: {
+        title: 'Калькулятор калорий в алкоголе',
+        lead: 'Выбери напиток и задай объём ползунком в мл или жидких унциях (fl oz). Быстрые кнопки помогают сразу выбрать 100 мл, бокал или целую бутылку.',
+        drink: 'Напиток',
+        unit: 'Единицы',
+        amount: 'Объём',
+        totalLabel: 'Примерно калорий',
+        perUnit100: 'На 100 мл',
+        perUnitOz: 'На fl oz',
+        pureAlcohol: 'Чистый алкоголь',
+        unitKcal: 'ккал',
+        unitMl: 'мл',
+        unitOz: 'fl oz',
+        unitG: 'г',
+        bottle: 'Бутылка',
+        note: 'Приблизительные значения по типичной крепости и остаточному сахару. Сладкие вина, крафтовое пиво и сладкие миксеры могут быть заметно калорийнее.',
+    },
+};
+
+function buildCalorieCalculator(lang) {
+    const t = CAL_CALC_STRINGS[lang] || CAL_CALC_STRINGS.en;
+    const options = CAL_CALC_DRINKS.map(d =>
+        `                <option value="${d.id}" data-kcal100="${d.kcal100}" data-abv="${d.abv}" data-default-ml="${d.defaultMl}" data-max-ml="${d.maxMl}" data-step-ml="${d.stepMl}" data-presets="${d.presets}">${d.label[lang] || d.label.en}</option>`
+    ).join('\n');
+
+    return `<div class="bac-calc cal-calc" data-locale="${lang}" data-unit-kcal="${t.unitKcal}" data-unit-ml="${t.unitMl}" data-unit-oz="${t.unitOz}" data-unit-g="${t.unitG}" data-per-100="${t.perUnit100}" data-per-oz="${t.perUnitOz}" data-bottle="${t.bottle}">
+    <h2 class="bac-calc-title">${t.title}</h2>
+    <p class="bac-calc-lead">${t.lead}</p>
+    <div class="cal-calc-grid">
+        <div class="bac-field">
+            <label for="cal-drink">${t.drink}</label>
+            <select id="cal-drink">
+${options}
+            </select>
+        </div>
+        <div class="bac-field cal-unit-field">
+            <label>${t.unit}</label>
+            <div class="cal-unit-toggle" role="group" aria-label="${t.unit}">
+                <button type="button" class="cal-unit-btn active" data-unit="ml" aria-pressed="true">${t.unitMl}</button>
+                <button type="button" class="cal-unit-btn" data-unit="oz" aria-pressed="false">${t.unitOz}</button>
+            </div>
+        </div>
+        <div class="bac-field bac-field-wide">
+            <label for="cal-amount">${t.amount} <output id="cal-amount-out" for="cal-amount">500 ${t.unitMl}</output></label>
+            <input type="range" id="cal-amount" value="500" min="0" max="1500" step="10">
+            <div class="cal-presets" id="cal-presets"></div>
+        </div>
+    </div>
+    <div class="bac-calc-results">
+        <div class="bac-headline">
+            <span class="bac-headline-label">${t.totalLabel}</span>
+            <span class="bac-headline-value" id="cal-total">–</span>
+        </div>
+        <dl class="bac-rows">
+            <div class="bac-row"><dt id="cal-per-label">${t.perUnit100}</dt><dd id="cal-per-val">–</dd></div>
+            <div class="bac-row"><dt>${t.pureAlcohol}</dt><dd id="cal-grams">–</dd></div>
+        </dl>
+    </div>
+    <p class="bac-calc-note">${t.note}</p>
+</div>`;
+}
+
 // Ensure folders exist
 langs.forEach(lang => {
     const dirPath = path.join(root, lang);
@@ -1100,10 +1245,11 @@ langs.forEach(lang => {
         const filePath = path.join(root, 'assets', 'docs', 'articles', `${article.slug}_${lang}.md`);
         let bodyHtml = '';
         if (fs.existsSync(filePath)) {
-            // marked leaves the [[BAC_CALCULATOR]] token wrapped in a <p>; swap the whole
+            // marked leaves widget tokens wrapped in a <p>; swap the whole
             // paragraph so the widget is not nested inside one.
             bodyHtml = marked.parse(fs.readFileSync(filePath, 'utf8'))
-                .replace(/<p>\s*\[\[BAC_CALCULATOR\]\]\s*<\/p>/g, () => buildBacCalculator(lang));
+                .replace(/<p>\s*\[\[BAC_CALCULATOR\]\]\s*<\/p>/g, () => buildBacCalculator(lang))
+                .replace(/<p>\s*\[\[CALORIE_CALCULATOR\]\]\s*<\/p>/g, () => buildCalorieCalculator(lang));
         } else {
             console.warn(`Warning: Article file not found: ${filePath}`);
             bodyHtml = `<p>Coming Soon</p>`;
@@ -1128,7 +1274,8 @@ articles.forEach(article => {
         const title = (article.title.en || '').replace(/^Relimie\s*[–-]\s*/, '');
         // Describe the interactive widget rather than leaking its build-time token.
         const body = fs.readFileSync(filePath, 'utf8')
-            .replace(/\[\[BAC_CALCULATOR\]\]/g, '(An interactive blood-alcohol calculator is embedded here on the web page: it takes grams of pure alcohol, body weight, gender and hours since the last drink, and returns the estimated per mille value, the peak, the time until below 0.5 permille and the time until fully cleared.)');
+            .replace(/\[\[BAC_CALCULATOR\]\]/g, '(An interactive blood-alcohol calculator is embedded here on the web page: it takes grams of pure alcohol, body weight, gender and hours since the last drink, and returns the estimated per mille value, the peak, the time until below 0.5 permille and the time until fully cleared.)')
+            .replace(/\[\[CALORIE_CALCULATOR\]\]/g, '(An interactive alcohol calorie calculator is embedded here on the web page: visitors pick a drink such as beer, wheat beer, light beer, white/red/rosé wine, prosecco, vodka, gin, whisky, rum, gin & tonic, Aperol Spritz, cocktail or cream liqueur, choose ml or US fl oz, slide to any amount or tap a glass/100 ml/bottle preset, and see estimated calories, calories per 100 ml or fl oz, and grams of pure alcohol.)');
         llmsFull += `## ARTICLE: ${title}\n\n` + body + `\n\n---\n\n`;
     }
 });

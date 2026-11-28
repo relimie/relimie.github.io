@@ -1,25 +1,32 @@
-# Wie viele Kalorien hat Alkohol? Wein, Bier & Spirituosen im Vergleich
+# Wie viele Kalorien hat Alkohol? Rechner & Tabelle
 
 Wenn wir darüber nachdenken, was wir essen und trinken, fällt Alkohol oft leise aus der Rechnung. Ein Glas Wein nach der Arbeit, ein Bier mit Freunden, ein Cocktail zum Abschluss des Abends. Diese Momente zählen und dürfen genossen werden. Sie bringen aber mehr Kalorien mit, als die meisten erwarten. Die Zahlen zu kennen hat nichts mit schlechtem Gewissen zu tun. Es hilft dir einfach, das ganze Bild zu sehen, damit deine Entscheidungen wirklich deine bleiben.
 
-## Die kurze Antwort
+[[CALORIE_CALCULATOR]]
+
+## Alkohol-Kalorien-Tabelle: pro 100 ml, Glas & Flasche
 
 Reiner Alkohol enthält etwa 7 Kalorien pro Gramm, fast so viel wie reines Fett (9 kcal/g) und beinahe doppelt so viel wie Zucker oder Eiweiß (4 kcal/g). Dazu kommt bei vielen Getränken noch Zucker aus Fillern, Säften und Likören.
 
-So schneiden gängige Getränke ab. Die Werte sind Näherungswerte und hängen von Stärke und Menge ab.
+So schneiden gängige Getränke ab. Die Werte sind Näherungswerte und hängen von Stärke und Restzucker ab.
 
-| Getränk | Typische Menge | Kalorien (ca.) |
-|---|---|---|
-| Trockener Weißwein | 175 ml Glas (12 %) | ~140 kcal |
-| Rotwein | 175 ml Glas (13 %) | ~170 kcal |
-| Großes Glas Wein | 250 ml (13 %) | ~240 kcal |
-| Sekt oder Champagner | 125 ml Flöte | ~90 kcal |
-| Bier (Lager, Pils) | 0,5 l (5 %) | ~215 kcal |
-| Flaschenbier | 330 ml (5 %) | ~140 kcal |
-| Spirituose (Gin, Wodka, Whisky) | 2 cl (40 %) | ~55 kcal |
-| Gin Tonic | 2 cl plus normales Tonic | ~120 kcal |
-| Margarita oder Mixgetränk | ein Glas | ~250 bis 350 kcal |
-| Sahnelikör | 5 cl | ~160 kcal |
+| Getränk | Pro 100 ml | Typische Portion | Flasche / 1 Liter |
+|---|---|---|---|
+| Bier (Pils / Lager, 5 %) | ~43 kcal | 0,33 l (~140 kcal) · 0,5 l (~215 kcal) | 1 Liter (~430 kcal) |
+| Weizenbier (5,4 %) | ~48 kcal | 0,5 l (~240 kcal) | 1 Liter (~480 kcal) |
+| Leichtbier (3,5 %) | ~30 kcal | 0,33 l (~100 kcal) · 0,5 l (~150 kcal) | 1 Liter (~300 kcal) |
+| Trockener Weißwein (12 %) | ~72 kcal | 175 ml Glas (~125 kcal) | 0,75 l Flasche (~540 kcal) |
+| Rotwein (13 %) | ~82 kcal | 175 ml Glas (~145 kcal) | 0,75 l Flasche (~615 kcal) |
+| Roséwein (12 %) | ~75 kcal | 175 ml Glas (~130 kcal) | 0,75 l Flasche (~565 kcal) |
+| Sekt / Prosecco / Champagner (11,5 %) | ~72 kcal | 125 ml Glas (~90 kcal) | 0,75 l Flasche (~540 kcal) |
+| Wodka (40 %) | ~222 kcal | 2 cl (~45 kcal) · 4 cl (~90 kcal) | 0,7 l Flasche (~1.555 kcal) |
+| Gin (40 %) | ~222 kcal | 2 cl (~45 kcal) · 4 cl (~90 kcal) | 0,7 l Flasche (~1.555 kcal) |
+| Whisky / Whiskey (40 %) | ~225 kcal | 2 cl (~45 kcal) · 4 cl (~90 kcal) | 0,7 l Flasche (~1.575 kcal) |
+| Rum (40 %) | ~225 kcal | 2 cl (~45 kcal) · 4 cl (~90 kcal) | 0,7 l Flasche (~1.575 kcal) |
+| Gin Tonic (normales Tonic) | ~62 kcal | 200 ml Glas (~125 kcal) | – |
+| Aperol Spritz (ca. 8 %) | ~78 kcal | 200 ml Glas (~155 kcal) | – |
+| Margarita / Mix-Cocktail | ~145 kcal | 200 ml Glas (~290 kcal) | – |
+| Sahnelikör (17 %) | ~327 kcal | 5 cl Glas (~165 kcal) | 0,7 l Flasche (~2.290 kcal) |
 
 ## Warum die Kalorien so leicht übersehen werden
 
@@ -61,9 +68,12 @@ Pure Spirituosen mit einem kalorienfreien Filler wie Sodawasser oder zuckerfreie
 **Hat Wein oder Bier mehr Kalorien?**
 Pro Glas ist es knapp, aber es kommt auf die Menge an. Ein großes Bier schlägt meist ein kleines Glas Wein, weil die Portion größer ist. Bei gleicher Menge ist Wein kalorienreicher, weil er stärker ist.
 
+**Wie viele Kalorien hat eine Flasche Wein, Sekt oder Wodka?**
+Eine 0,75-l-Flasche trockener Weißwein oder Sekt liegt bei rund 540 kcal, eine Flasche Rotwein bei etwa 615 kcal. Eine 0,7-l-Flasche Wodka, Gin, Whisky oder Rum (40 %) kommt auf rund 1.555 bis 1.575 kcal — fast ausschließlich aus reinem Alkohol.
+
 **Zählen die Kalorien aus Alkohol wirklich?**
 Ja. Dein Körper nutzt die Energie aus Alkohol genauso wie die aus Nahrung, und weil er Alkohol zuerst verbrennt, werden andere Kalorien eher eingelagert. Deshalb gehören Getränke ins Bild, nicht daneben.
 
 ---
 
-Bereit, deine eigenen Zahlen zu sehen? [Trag dein erstes Getränk in Relimie ein](index.html#ls-logging), lies das [Benutzerhandbuch](guide.html) für den Einstieg in einer Minute, oder stöbere in weiteren [Artikeln zum achtsamen Trinken](articles.html).
+Bereit, deine eigenen Zahlen zu sehen? [Trag dein erstes Getränk in Relimie ein](index.html#ls-logging), probier unseren [Promille-Rechner](promille-calculator.html) aus, lies das [Benutzerhandbuch](guide.html) für den Einstieg in einer Minute, oder stöbere in weiteren [Artikeln zum achtsamen Trinken](articles.html).
