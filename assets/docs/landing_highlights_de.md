@@ -22,5 +22,5 @@ Wenn das Verlangen kommt, halte die Sphäre gedrückt für eine geführte Atemü
 ### Analysen, so genau du willst
 Vom einfachen Überblick bis zu tiefen Trends und dem Vollbild-Diagramm: sieh genau so viele Details, wie du möchtest.
 
-### Challenges, die deine Stadt bauen
-Kleine, gut erreichbare Ziele passend zu deiner aktuellen Lage: Jede gemeisterte Challenge lässt deine eigene kleine Stadt weiter wachsen.
+### Kleine Challenges, echte Kontrolle
+Kurze, erreichbare Ziele genau da, wo du gerade stehst: Fortschritt durch machbare Schritte statt purer Willenskraft.
