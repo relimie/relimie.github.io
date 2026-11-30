@@ -76,7 +76,7 @@ In Relimie läuft deine **Regenerations-Zeitleiste** automatisch ab deinem letzt
 
 > 🎁 **In der kostenlosen Version enthalten:** Die Regenerations-Zeitleiste steht allen Nutzerinnen und Nutzern von Relimie ohne Abo zur Verfügung.
 
-Zu wissen, *warum* sich eine Woche, zwei Wochen oder ein Monat ohne Alkohol lohnen, ist die eine Seite. Die andere Frage ist, wie du diese Tage im Alltag tatsächlich schaffst, ohne an einer strengen Alles-oder-nichts-Regel zu scheitern. Genau darum geht es im zweiten Teil dieser Reihe: [Warum kleine Schritte besser funktionieren als große Vorsätze](guide.html#6-challenges).
+Zu wissen, *warum* sich schon eine Pause von einigen Tagen oder Wochen lohnt, ist die eine Seite. Die andere Frage ist, wie du diese Tage im Alltag tatsächlich schaffst, ohne an einer strengen Alles-oder-nichts-Regel zu scheitern. Genau darum geht es im zweiten Teil dieser Reihe: [Warum kleine Schritte besser funktionieren als große Vorsätze](challenges-small-steps.html).
 
 ## Häufige Fragen
 

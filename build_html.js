@@ -82,6 +82,27 @@ const articles = [
         },
     },
     {
+        slug: 'challenges-small-steps',
+        published: '2026-11-30',
+        modified: '2026-11-30',
+        faq: true,
+        title: {
+            en: 'Cutting Down on Alcohol: Why Small Challenges Work Better',
+            de: 'Weniger Alkohol trinken: Warum kleine Challenges wirken',
+            ru: 'Меньше алкоголя: почему маленькие шаги работают лучше',
+        },
+        description: {
+            en: 'Why small, reachable challenges beat rigid all-or-nothing alcohol resolutions: the psychology of mastery, near-term goals, avoiding slip spirals and Relimie Challenges.',
+            de: 'Warum kleine, machbare Challenges strengen Alles-oder-nichts-Vorsätzen beim Alkohol überlegen sind: Psychologie kleiner Schritte und wie Relimie dabei hilft.',
+            ru: 'Почему небольшие посильные задачи при сокращении алкоголя работают лучше жёстких запретов: психология привычек и как устроены Вызовы в Relimie.',
+        },
+        keywords: {
+            en: 'cut down on alcohol, small challenges alcohol, sober streak challenge, habit change psychology, drink less alcohol, alcohol moderation app',
+            de: 'weniger Alkohol trinken, Alkohol reduzieren Challenge, alkoholfreie Phase, kleine Schritte Gewohnheiten, kontrolliertes Trinken, Alkohol Pause durchhalten',
+            ru: 'пить меньше алкоголя, как сократить алкоголь, трезвый период, маленькие шаги привычки, контроль алкоголя, задачи без алкоголя',
+        },
+    },
+    {
         slug: 'drinking-diary',
         published: '2026-10-29',
         modified: '2026-10-29',
@@ -691,7 +712,7 @@ const HIGHLIGHT_ICONS = [
 ];
 
 // Target for each value card (matches HIGHLIGHT_ICONS / markdown order):
-// promille calculator -> calorie calculator -> recovery timeline -> logging -> baseline -> diary -> cravings -> analytics -> challenges (guide).
+// promille calculator -> calorie calculator -> recovery timeline -> logging -> baseline -> diary -> cravings -> analytics -> challenges article.
 // Entries may be a string or a per-language map { en, de, ru }.
 const HIGHLIGHT_LINKS = [
     'promille-calculator.html',
@@ -702,7 +723,7 @@ const HIGHLIGHT_LINKS = [
     '#ls-diary',
     '#ls-cravings',
     '#ls-analytics',
-    { en: 'guide.html#6-challenges', de: 'guide.html#6-challenges', ru: 'guide.html#6-вызовы' },
+    'challenges-small-steps.html',
 ];
 
 // Build the home value grid from assets/docs/landing_highlights_<lang>.md.

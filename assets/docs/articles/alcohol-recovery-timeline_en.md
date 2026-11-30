@@ -76,7 +76,7 @@ In Relimie, your **Regeneration Timeline** runs automatically in the background 
 
 > 🎁 **Included in the free version:** The Regeneration Timeline is available to every Relimie user without a subscription.
 
-Knowing *why* a week, two weeks, or a month without alcohol pays off is the first half. The harder part is getting through those days without burning out on a rigid all-or-nothing rule — which is where small, doable challenges come in. Read our companion guide on [why small steps beat big resolutions](guide.html#6-challenges) to see how Relimie breaks longer stretches into reachable goals.
+Knowing *why* a break of a few days or weeks pays off is the first half. The harder part is getting through those days without burning out on a rigid all-or-nothing rule — which is where small, doable challenges come in. Read our companion guide on [why small steps beat big resolutions](challenges-small-steps.html) to see how Relimie breaks longer stretches into reachable goals.
 
 ## Frequently asked questions
 
