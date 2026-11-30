@@ -4,6 +4,9 @@ See an estimated blood alcohol level from your logged drinks and how long your b
 ### Alcohol Calorie Calculator
 Pick a drink and slide to your amount in ml or fl oz to see the calories and pure alcohol in grams, or compare wine, beer and spirits.
 
+### Recovery Timeline
+Slide from Day 1 to one year alcohol-free to see how sleep, skin, blood pressure and your liver recover week by week.
+
 ### Made for Self-Confident Individuals
 For those who enjoy a fine glass and want to keep it a pleasure: in moderation, mindfully, and free of guilt or judgment.
 

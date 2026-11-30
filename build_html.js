@@ -13,7 +13,7 @@ const APP_VERSION = '2.3.1';
 // to refetch assets. Bump on ANY deploy that changes style.css / script.js / translations.js
 // (otherwise a stale translations.js can leave the old copy/banner showing). Not user-visible,
 // so it does not need to match APP_VERSION — use a build tag or date.
-const ASSET_VERSION = '20261128d';
+const ASSET_VERSION = '20261130c';
 // Store listings and the official badge images. Apple's badge is an SVG served by
 // Apple; Google's is the official Play badge PNG (English is used on all three
 // languages, matching the English-only Apple badge).
@@ -60,6 +60,27 @@ const hubMeta = {
 };
 
 const articles = [
+    {
+        slug: 'alcohol-recovery-timeline',
+        published: '2026-11-30',
+        modified: '2026-11-30',
+        faq: true,
+        title: {
+            en: 'What Happens When You Stop Drinking: Recovery Timeline',
+            de: 'Ohne Alkohol: Wie sich der Körper Tag für Tag erholt',
+            ru: 'Восстановление без алкоголя: что меняется со временем',
+        },
+        description: {
+            en: 'Interactive alcohol recovery timeline from day 1 to 1 year: sleep, skin, blood pressure, liver and energy week by week, backed by health research.',
+            de: 'Interaktive Regenerations-Zeitleiste ohne Alkohol von Tag 1 bis 1 Jahr: Schlaf, Haut, Blutdruck, Leber und Energie Woche für Woche im Überblick.',
+            ru: 'Интерактивная шкала восстановления без алкоголя от первого дня до года: сон, кожа, давление, печень и энергия по дням и неделям.',
+        },
+        keywords: {
+            en: 'alcohol recovery timeline, what happens when you stop drinking, 30 days without alcohol, dry january timeline, body recovery alcohol, liver recovery alcohol',
+            de: 'Alkohol Regeneration, was passiert wenn man keinen Alkohol trinkt, 30 Tage ohne Alkohol, Körper Erholung ohne Alkohol, Leber Regeneration Alkohol, Alkoholfasten',
+            ru: 'восстановление после отказа от алкоголя, что происходит если не пить, 30 дней без алкоголя, шкала восстановления, отказ от алкоголя по дням',
+        },
+    },
     {
         slug: 'drinking-diary',
         published: '2026-10-29',
@@ -655,11 +676,12 @@ function buildCarousel(sectionNum) {
 
 // Inline SVG icons for the home value grid, one per card (in markdown order).
 // stroke="currentColor" so CSS tints them teal. Order: promille gauge,
-// calorie flame, companion compass, baseline/control, diary, cravings breath,
-// analytics, challenges trophy.
+// calorie flame, recovery pulse, companion compass, baseline/control, diary,
+// cravings breath, analytics, challenges trophy.
 const HIGHLIGHT_ICONS = [
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15l3.5-3.5"/><path d="M20.3 18a9 9 0 1 0-16.6 0"/><path d="M4 18h16"/><circle cx="12" cy="15" r="1.5"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-3 7-7 0-3-2-5.5-3.5-7.5-.4 1.5-1.4 2.5-2.5 2.5 1-3.5-.5-7-3-8.5 0 3.5-2.5 5.5-4 8-1 1.7-1 3.5-1 5.5 0 4 3 7 7 7z"/></svg>',
+    '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2.2 4.8-4.8 2.2 2.2-4.8z"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
     '<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h11a1 1 0 0 1 1 1v15H7a2 2 0 0 1-2-2V6a2 2 0 0 1 1-1.7"/><path d="M9 9h6M9 13h4"/></svg>',
@@ -669,11 +691,12 @@ const HIGHLIGHT_ICONS = [
 ];
 
 // Target for each value card (matches HIGHLIGHT_ICONS / markdown order):
-// promille calculator -> calorie calculator -> logging -> baseline -> diary -> cravings -> analytics -> challenges (guide).
+// promille calculator -> calorie calculator -> recovery timeline -> logging -> baseline -> diary -> cravings -> analytics -> challenges (guide).
 // Entries may be a string or a per-language map { en, de, ru }.
 const HIGHLIGHT_LINKS = [
     'promille-calculator.html',
     'calories-in-alcohol.html',
+    'alcohol-recovery-timeline.html',
     '#ls-logging',
     '#ls-hero',
     '#ls-diary',
@@ -938,6 +961,127 @@ ${options}
 </div>`;
 }
 
+// ── Recovery timeline slider widget ──────────────────────────────────────────
+// Injected into article markdown wherever the token [[REGEN_TIMELINE]] appears.
+// 9-stage fine-grained scale (Days 1..30 day-by-day on the slider, then Months 2..12).
+const REGEN_STAGES = {
+    en: [
+        { day: 1,   chip: 'Day 1',    title: 'Alcohol cleared',          desc: 'Alcohol leaves your bloodstream; hydration and blood sugar begin stabilizing as your liver stops prioritizing ethanol.' },
+        { day: 2,   chip: 'Days 2–3', title: 'Adjustment hump',          desc: 'For regular drinkers, the nervous system briefly rebounds: sleep can feel lighter and cravings may peak before easing.' },
+        { day: 4,   chip: 'Week 1',   title: 'Sleep and energy return',  desc: 'Natural REM and deep sleep cycles recover; mornings feel clearer and daytime energy starts rising.' },
+        { day: 8,   chip: 'Week 2',   title: 'Digestion, skin & focus',  desc: 'Stomach irritation and reflux settle, skin looks fresher and less puffy, and mental fog lifts.' },
+        { day: 15,  chip: 'Week 3',   title: 'Blood pressure & energy',  desc: 'Empty alcohol calories drop off, blood pressure begins easing, and physical endurance improves.' },
+        { day: 30,  chip: '30 Days',  title: 'Metabolic & liver reset',  desc: 'Measurable improvements in insulin resistance, blood pressure, liver markers and weight — plus a clear view of your habits.' },
+        { day: 60,  chip: '3 Months', title: 'Steady mood & sleep',      desc: 'Sleep normalizes consistently, and mood swings or low-grade anxiety linked to regular drinking level out.' },
+        { day: 120, chip: '6 Months', title: 'Systems stronger',         desc: 'Liver, heart and immune system keep strengthening, and recovery from physical effort feels easier.' },
+        { day: 365, chip: '1 Year',   title: 'Long-term milestone',      desc: 'Long-term risk of cardiovascular disease, chronic liver disease and several alcohol-related cancers drops meaningfully.' },
+    ],
+    de: [
+        { day: 1,   chip: 'Tag 1',     title: 'Alkohol abgebaut',         desc: 'Der Alkohol verlässt das Blut; Flüssigkeitshaushalt und Blutzucker beginnen sich zu stabilisieren.' },
+        { day: 2,   chip: 'Tag 2-3',   title: 'Umstellungsphase',         desc: 'Bei regelmäßigem Konsum dreht das Nervensystem kurz höher: Der Schlaf kann unruhiger sein und das Verlangen seinen Höhepunkt erreichen.' },
+        { day: 4,   chip: '1. Woche',  title: 'Schlaf & Energie kehren zurück', desc: 'Tiefschlaf und REM-Phasen erholen sich; der Morgen fühlt sich klarer an und die Energie steigt.' },
+        { day: 8,   chip: '2. Woche',  title: 'Magen, Haut & klarer Kopf', desc: 'Die Magenschleimhaut beruhigt sich, die Haut wirkt frischer und weniger geschwollen, der Kopf wird klarer.' },
+        { day: 15,  chip: '3. Woche',  title: 'Blutdruck & neuer Schwung', desc: 'Flüssige Kalorien fallen weg, der Blutdruck beginnt zu sinken, Konzentration und Ausdauer verbessern sich.' },
+        { day: 30,  chip: '30 Tage',   title: 'Stoffwechsel & Leber entlastet', desc: 'Messbare Verbesserungen bei Insulinsensitivität, Blutdruck, Leberwerten und Gewicht, plus ein klarer Blick auf deine Gewohnheiten.' },
+        { day: 60,  chip: '3 Monate',  title: 'Stabile Stimmung & Schlaf', desc: 'Der Schlaf stabilisiert sich dauerhaft; Stimmungsschwankungen und innere Unruhe flachen ab.' },
+        { day: 120, chip: '6 Monate',  title: 'Gestärktes System',        desc: 'Leber, Herz und Immunsystem arbeiten stabiler, und der Körper regeneriert sich schneller.' },
+        { day: 365, chip: '1 Jahr',    title: 'Langfristiger Meilenstein', desc: 'Das langfristige Risiko für Herz-Kreislauf-Erkrankungen, Leberschäden und mehrere Krebsarten sinkt deutlich.' },
+    ],
+    ru: [
+        { day: 1,   chip: 'День 1',    title: 'Алкоголь выведен',         desc: 'Спирт покидает кровь; водный баланс и уровень сахара начинают выравниваться.' },
+        { day: 2,   chip: 'Дни 2–3',   title: 'Непростой переход',        desc: 'При регулярном употреблении нервная система на пару дней переходит в режим возбудимости: сон чутче, тяга может усилиться.' },
+        { day: 4,   chip: '1-я неделя', title: 'Возвращается сон',        desc: 'Восстанавливаются фазы глубокого и быстрого сна; утро становится яснее, появляется больше энергии.' },
+        { day: 8,   chip: '2-я неделя', title: 'Желудок, кожа и фокус',   desc: 'Успокаивается слизистая желудка, кожа выглядит свежее и менее отёчной, уходит ощущение «тумана в голове».' },
+        { day: 15,  chip: '3-я неделя', title: 'Давление и тонус',        desc: 'Уходят лишние калории из напитков, начинает мягко снижаться давление, растут концентрация и выносливость.' },
+        { day: 30,  chip: '30 дней',   title: 'Обновление обмена и печени', desc: 'Заметные сдвиги по анализам: ниже инсулинорезистентность и давление, спокойнее печёночные показатели, яснее привычки.' },
+        { day: 60,  chip: '3 месяца',  title: 'Ровный сон и настроение',  desc: 'Сон становится стабильно глубоким, а перепады настроения и фоновая тревожность сглаживаются.' },
+        { day: 120, chip: '6 месяцев', title: 'Крепче органы и иммунитет', desc: 'Печень, сердце и иммунная система продолжают укрепляться, организм быстрее восстанавливается после нагрузок.' },
+        { day: 365, chip: '1 год',     title: 'Долгосрочный рубеж',       desc: 'Заметно снижается долгосрочный риск сердечно-сосудистых заболеваний, болезней печени и ряда видов рака.' },
+    ],
+};
+
+const REGEN_WIDGET_STRINGS = {
+    en: {
+        title: 'Alcohol recovery timeline',
+        lead: 'Slide day by day through the first month and onward to one year, or tap any milestone below.',
+        daysLabel: 'Time alcohol-free',
+        stageLabel: 'Phase',
+        nextLabel: 'Next milestone',
+        of: 'of',
+        inPrefix: 'In',
+        dayOne: 'day',
+        dayOther: 'days',
+        complete: 'All milestones reached — 1 year alcohol-free',
+        note: 'General orientation based on public health guidance and clinical studies — not medical advice. Individual recovery varies.',
+    },
+    de: {
+        title: 'Regenerations-Zeitleiste ohne Alkohol',
+        lead: 'Schieb den Regler Tag für Tag durch den ersten Monat bis zu einem Jahr oder tippe direkt auf einen Meilenstein.',
+        daysLabel: 'Zeit ohne Alkohol',
+        stageLabel: 'Phase',
+        nextLabel: 'Nächster Meilenstein',
+        of: 'von',
+        inPrefix: 'In',
+        dayOne: 'Tag',
+        dayOther: 'Tage',
+        dayOtherDat: 'Tagen',
+        complete: 'Alle Meilensteine erreicht: 1 Jahr ohne Alkohol',
+        note: 'Allgemeine Orientierung auf Basis von Gesundheitsinformationen und Studien, keine medizinische Beratung. Die tatsächliche Erholung ist individuell.',
+    },
+    ru: {
+        title: 'Шкала восстановления без алкоголя',
+        lead: 'Двигай ползунок день за днём в первый месяц и дальше до года или выбери нужный этап кнопкой ниже.',
+        daysLabel: 'Время без алкоголя',
+        stageLabel: 'Этап',
+        nextLabel: 'Следующий рубеж',
+        of: 'из',
+        inPrefix: 'Через',
+        dayOne: 'день',
+        dayFew: 'дня',
+        dayMany: 'дней',
+        complete: 'Все этапы пройдены — год без алкоголя',
+        note: 'Общий ориентир по данным медицинских организаций и исследований, а не медицинская рекомендация. Реальное восстановление индивидуально.',
+    },
+};
+
+function buildRegenTimeline(lang) {
+    const t = REGEN_WIDGET_STRINGS[lang] || REGEN_WIDGET_STRINGS.en;
+    const stages = REGEN_STAGES[lang] || REGEN_STAGES.en;
+    const payload = JSON.stringify({
+        lang,
+        stages,
+        labels: {
+            stageLabel: t.stageLabel,
+            of: t.of,
+            dayOne: t.dayOne,
+            dayOther: t.dayOther,
+            dayFew: t.dayFew,
+            dayMany: t.dayMany,
+        },
+    }).replace(/</g, '\\u003c');
+    const stepDots = stages.map(() => '<span class="regen-step" aria-hidden="true"></span>').join('');
+
+    return `<div class="bac-calc regen-calc" data-locale="${lang}">
+    <script type="application/json" class="regen-data">${payload}</script>
+    <h2 class="bac-calc-title">${t.title}</h2>
+    <p class="bac-calc-lead">${t.lead}</p>
+    <div class="bac-field bac-field-wide">
+        <label for="regen-days">${t.daysLabel} <output id="regen-days-out" for="regen-days">7 ${t.dayOther || t.dayMany}</output></label>
+        <input type="range" id="regen-days" value="6" min="0" max="40" step="1">
+        <div class="cal-presets" id="regen-presets"></div>
+    </div>
+    <div class="regen-steps" id="regen-steps">${stepDots}</div>
+    <div class="bac-calc-results">
+        <div class="bac-headline">
+            <span class="bac-headline-label" id="regen-stage">${t.stageLabel}</span>
+            <span class="bac-headline-value" id="regen-title">–</span>
+            <p class="regen-desc" id="regen-desc"></p>
+        </div>
+    </div>
+    <p class="bac-calc-note">${t.note}</p>
+</div>`;
+}
+
 // Ensure folders exist
 langs.forEach(lang => {
     const dirPath = path.join(root, lang);
@@ -1185,6 +1329,7 @@ ${getSchemaOrg(lang, pageName, isIndex)}
                     <div class="dropdown-menu">
                         <a href="promille-calculator.html" data-i18n="promilleCalc">Promille Calculator</a>
                         <a href="calories-in-alcohol.html" data-i18n="calorieCalc">Calorie Calculator</a>
+                        <a href="alcohol-recovery-timeline.html" data-i18n="regenTimeline">Recovery Timeline</a>
                         <a href="articles.html" data-i18n="allArticles">All Articles</a>
                     </div>
                 </div>
@@ -1291,7 +1436,8 @@ langs.forEach(lang => {
             // paragraph so the widget is not nested inside one.
             bodyHtml = marked.parse(fs.readFileSync(filePath, 'utf8'))
                 .replace(/<p>\s*\[\[BAC_CALCULATOR\]\]\s*<\/p>/g, () => buildBacCalculator(lang))
-                .replace(/<p>\s*\[\[CALORIE_CALCULATOR\]\]\s*<\/p>/g, () => buildCalorieCalculator(lang));
+                .replace(/<p>\s*\[\[CALORIE_CALCULATOR\]\]\s*<\/p>/g, () => buildCalorieCalculator(lang))
+                .replace(/<p>\s*\[\[REGEN_TIMELINE\]\]\s*<\/p>/g, () => buildRegenTimeline(lang));
         } else {
             console.warn(`Warning: Article file not found: ${filePath}`);
             bodyHtml = `<p>Coming Soon</p>`;
@@ -1317,7 +1463,8 @@ articles.forEach(article => {
         // Describe the interactive widget rather than leaking its build-time token.
         const body = fs.readFileSync(filePath, 'utf8')
             .replace(/\[\[BAC_CALCULATOR\]\]/g, '(An interactive blood-alcohol calculator is embedded here on the web page: it takes grams of pure alcohol, body weight, gender and hours since the last drink, and returns the estimated per mille value, the peak, the time until below 0.5 permille and the time until fully cleared.)')
-            .replace(/\[\[CALORIE_CALCULATOR\]\]/g, '(An interactive alcohol calorie calculator is embedded here on the web page: visitors pick a drink such as beer, wheat beer, light beer, white/red/rosé wine, prosecco, vodka, gin, whisky, rum, gin & tonic, Aperol Spritz, cocktail or cream liqueur, choose ml or US fl oz, slide to any amount or tap a glass/100 ml/bottle preset, and see estimated calories, calories per 100 ml or fl oz, and grams of pure alcohol.)');
+            .replace(/\[\[CALORIE_CALCULATOR\]\]/g, '(An interactive alcohol calorie calculator is embedded here on the web page: visitors pick a drink such as beer, wheat beer, light beer, white/red/rosé wine, prosecco, vodka, gin, whisky, rum, gin & tonic, Aperol Spritz, cocktail or cream liqueur, choose ml or US fl oz, slide to any amount or tap a glass/100 ml/bottle preset, and see estimated calories, calories per 100 ml or fl oz, and grams of pure alcohol.)')
+            .replace(/\[\[REGEN_TIMELINE\]\]/g, '(An interactive alcohol recovery timeline slider is embedded here on the web page: visitors scrub day by day through the first 30 days and onward to 1 year, or tap milestone presets from Day 1 to 1 Year, to see the current recovery phase, what typically changes in the body, and how many days remain until the next milestone.)');
         llmsFull += `## ARTICLE: ${title}\n\n` + body + `\n\n---\n\n`;
     }
 });

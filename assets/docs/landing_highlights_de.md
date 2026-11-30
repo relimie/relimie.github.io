@@ -4,6 +4,9 @@ Sieh aus deinen erfassten Drinks eine Promille-Schätzung und die Zeit bis zum A
 ### Alkohol-Kalorien-Rechner
 Wähl ein Getränk und stell die Menge in ml oder fl oz ein — mit Kalorien, reinem Alkohol in Gramm und Vergleichstabelle für Bier, Wein & Spirituosen.
 
+### Regenerations-Zeitleiste
+Schieb den Regler von Tag 1 bis zu einem Jahr ohne Alkohol und sieh Woche für Woche, wie sich Schlaf, Haut, Blutdruck und Leber erholen.
+
 ### Für selbstbewusste Genießer gemacht
 Für alle, die ein edles Tröpfchen genießen und es maßvoll und achtsam halten möchten, ganz ohne Schuldgefühle oder Urteil.
 

@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initStickyLegal();
     initBacCalculator();
     initCalorieCalculator();
+    initRegenTimeline();
 });
 
 // Load static localized strings via data-i18n tags
@@ -392,6 +393,117 @@ function initCalorieCalculator() {
     amountMl = initial.defaultMl;
     syncSliderBounds(initial);
     buildPresets(initial);
+    render();
+}
+
+// Interactive recovery timeline slider (mounted only on pages containing .regen-calc).
+// Uses a non-linear day map so positions 0..29 cover Days 1..30 one day at a time,
+// and positions 30..40 glide smoothly across Months 2..12 up to Day 365.
+function initRegenTimeline() {
+    const root = document.querySelector('.regen-calc');
+    if (!root) return;
+
+    const dataEl = root.querySelector('.regen-data');
+    const slider = document.getElementById('regen-days');
+    const outDays = document.getElementById('regen-days-out');
+    const presetsBox = document.getElementById('regen-presets');
+    const stepsBox = document.getElementById('regen-steps');
+    const outTitle = document.getElementById('regen-title');
+    const outDesc = document.getElementById('regen-desc');
+    const outStage = document.getElementById('regen-stage');
+    const outNext = document.getElementById('regen-next');
+
+    if (!dataEl || !slider) return;
+    let payload;
+    try { payload = JSON.parse(dataEl.textContent); } catch (e) { return; }
+
+    const stages = payload.stages || [];
+    const labels = payload.labels || {};
+    if (stages.length === 0) return;
+
+    // Non-linear slider stops: Days 1..30 (1-day resolution), then 45..365
+    const DAY_STOPS = [];
+    for (let d = 1; d <= 30; d++) DAY_STOPS.push(d);
+    [45, 60, 75, 90, 120, 150, 180, 210, 240, 300, 365].forEach(d => DAY_STOPS.push(d));
+
+    slider.min = '0';
+    slider.max = String(DAY_STOPS.length - 1);
+    slider.step = '1';
+
+    function pluralDays(n, dative) {
+        if (payload.lang === 'ru') {
+            const mod10 = n % 10;
+            const mod100 = n % 100;
+            if (mod10 === 1 && mod100 !== 11) return `${n}\u00A0${labels.dayOne}`;
+            if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return `${n}\u00A0${labels.dayFew}`;
+            return `${n}\u00A0${labels.dayMany}`;
+        }
+        if (n === 1) return `${n} ${labels.dayOne}`;
+        return `${n} ${(dative && labels.dayOtherDat) ? labels.dayOtherDat : labels.dayOther}`;
+    }
+
+    function indexForDay(day) {
+        let best = 0;
+        for (let i = 0; i < DAY_STOPS.length; i++) {
+            if (DAY_STOPS[i] <= day) best = i;
+        }
+        return best;
+    }
+
+    function stageForDay(day) {
+        let idx = 0;
+        for (let i = 0; i < stages.length; i++) {
+            if (day >= stages[i].day) idx = i;
+        }
+        return idx;
+    }
+
+    if (presetsBox) {
+        presetsBox.innerHTML = '';
+        stages.forEach(st => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'cal-preset-btn';
+            btn.dataset.day = String(st.day);
+            btn.textContent = st.chip;
+            btn.addEventListener('click', () => {
+                slider.value = String(indexForDay(st.day));
+                render();
+            });
+            presetsBox.appendChild(btn);
+        });
+    }
+
+    function render() {
+        const stopIdx = Math.max(0, Math.min(DAY_STOPS.length - 1, parseInt(slider.value, 10) || 0));
+        const day = DAY_STOPS[stopIdx];
+        const stageIdx = stageForDay(day);
+        const current = stages[stageIdx];
+        const next = stageIdx + 1 < stages.length ? stages[stageIdx + 1] : null;
+
+        if (outDays) outDays.textContent = pluralDays(day);
+        if (outStage) outStage.textContent = `${labels.stageLabel} (${stageIdx + 1} ${labels.of} ${stages.length})`;
+        if (outTitle) outTitle.textContent = `${current.chip} · ${current.title}`;
+        if (outDesc) outDesc.textContent = current.desc;
+
+        if (stepsBox) {
+            stepsBox.querySelectorAll('.regen-step').forEach((el, i) => {
+                el.classList.toggle('reached', i < stageIdx);
+                el.classList.toggle('current', i === stageIdx);
+            });
+        }
+
+        if (presetsBox) {
+            presetsBox.querySelectorAll('.cal-preset-btn').forEach(btn => {
+                const targetDay = parseInt(btn.dataset.day, 10);
+                btn.classList.toggle('active', targetDay === current.day);
+            });
+        }
+    }
+
+    slider.addEventListener('input', render);
+    // Start on Day 7 (Week 1) so visitors immediately see a rewarding stage and can scrub both ways
+    slider.value = String(indexForDay(7));
     render();
 }
 

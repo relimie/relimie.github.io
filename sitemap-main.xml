@@ -2,14 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <!-- Homepages -->
-  <url><loc>https://relimie.com/en/index.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://relimie.com/de/index.html</loc><lastmod>2026-11-28</lastmod></url>
-  <url><loc>https://relimie.com/ru/index.html</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://relimie.com/en/index.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://relimie.com/de/index.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://relimie.com/ru/index.html</loc><lastmod>2026-11-30</lastmod></url>
 
   <!-- Article Hub -->
-  <url><loc>https://relimie.com/en/articles.html</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://relimie.com/de/articles.html</loc><lastmod>2026-10-29</lastmod></url>
-  <url><loc>https://relimie.com/ru/articles.html</loc><lastmod>2026-10-29</lastmod></url>
+  <url><loc>https://relimie.com/en/articles.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://relimie.com/de/articles.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://relimie.com/ru/articles.html</loc><lastmod>2026-11-30</lastmod></url>
+
+  <!-- Article: What Happens When You Stop Drinking: Recovery Timeline -->
+  <url><loc>https://relimie.com/en/alcohol-recovery-timeline.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://relimie.com/de/alcohol-recovery-timeline.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://relimie.com/ru/alcohol-recovery-timeline.html</loc><lastmod>2026-11-30</lastmod></url>
 
   <!-- Article: How to Keep a Drinking Diary & Alcohol Calendar -->
   <url><loc>https://relimie.com/en/drinking-diary.html</loc><lastmod>2026-10-29</lastmod></url>
