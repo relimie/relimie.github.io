@@ -462,6 +462,28 @@ main {
     background: var(--accent-teal-hover);
 }
 
+/* Warm gold accent to set the 3 interactive tool cards apart from the teal app-feature cards */
+.value-card--tool {
+    background: linear-gradient(145deg, rgba(251, 191, 36, 0.12) 0%, rgba(245, 158, 11, 0.05) 100%);
+    border-color: rgba(251, 191, 36, 0.36);
+    box-shadow: inset 0 1px 0 rgba(251, 191, 36, 0.22), 0 8px 24px rgba(251, 191, 36, 0.06);
+}
+
+.value-card--tool .value-icon {
+    color: #FBBF24;
+    background: rgba(251, 191, 36, 0.16);
+    border-color: rgba(251, 191, 36, 0.4);
+}
+
+.value-card--tool h3 {
+    color: #FDE68A;
+}
+
+.value-card--tool:hover {
+    border-color: rgba(251, 191, 36, 0.68);
+    background: linear-gradient(145deg, rgba(251, 191, 36, 0.18) 0%, rgba(245, 158, 11, 0.09) 100%);
+}
+
 .value-card:focus-visible {
     outline: 2px solid var(--accent-teal);
     outline-offset: 3px;
